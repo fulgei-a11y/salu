@@ -1,6 +1,6 @@
 /* Notizie del giorno, generate automaticamente dagli script. */
 window.QO_DATI = {
-  "aggiornato": "2026-11-28T14:09:58.732Z",
+  "aggiornato": "2026-11-28T22:07:35.886Z",
   "notizie": [
     {
       "titolo": "Sorveglianza RespiVirNet, nell'ultima settimana 532mila casi di Infezioni Respiratorie Acute",
@@ -31,25 +31,25 @@ window.QO_DATI = {
       "tipo": "ufficiale"
     },
     {
-      "titolo": "Virus respiratorio sinciziale, appello per vaccini ad anziani e fragili",
-      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/11/28/virus-respiratorio-sinciziale-appello-per-vaccini-ad-anziani-e-fragili_bd233708-6ac0-47da-90bf-1385f219f081.html",
-      "data": "2026-11-28T11:36:42.000Z",
+      "titolo": "Sonno, umore e digestione, i sintomi del Parkinson che vanno oltre il tremore",
+      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/11/28/sonno-umore-e-digestione-i-sintomi-del-parkinson-che-vanno-oltre-il-tremore_46ccc4cb-cc8f-4213-be62-381411fe4c8a.html",
+      "data": "2026-11-28T20:23:42.000Z",
       "fonte": "ANSA Salute",
       "tipo": "stampa"
     },
     {
-      "titolo": "Regione Lazio, via libera ad accesso gratuito farmaco contro tumore pancreas",
-      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/11/26/regione-lazio-via-libera-ad-accesso-gratuito-farmaco-contro-tumore-pancreas_5706c0bd-25c1-4b55-a909-ad260fce5bd5.html",
-      "data": "2026-11-26T17:37:52.000Z",
+      "titolo": "Virus respiratorio sinciziale, appello per vaccini ad anziani e fragili",
+      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/11/28/virus-respiratorio-sinciziale-appello-per-vaccini-ad-anziani-e-fragili_bd233708-6ac0-47da-90bf-1385f219f081.html",
+      "data": "2026-11-28T11:36:42.000Z",
       "fonte": "ANSA Salute",
       "tipo": "stampa"
     }
   ],
   "stato": {
     "Ministero della Salute": 2,
-    "Istituto Superiore di Sanità": 18,
+    "Istituto Superiore di Sanità": 15,
     "ISS EpiCentro": 6,
     "ECDC (in inglese)": 1,
-    "ANSA Salute": 4
+    "ANSA Salute": 2
   }
 };
