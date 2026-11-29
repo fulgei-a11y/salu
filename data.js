@@ -1,6 +1,6 @@
 /* Notizie del giorno, generate automaticamente dagli script. */
 window.QO_DATI = {
-  "aggiornato": "2026-11-28T22:07:35.886Z",
+  "aggiornato": "2026-11-29T14:12:52.315Z",
   "notizie": [
     {
       "titolo": "Sorveglianza RespiVirNet, nell'ultima settimana 532mila casi di Infezioni Respiratorie Acute",
@@ -47,7 +47,7 @@ window.QO_DATI = {
   ],
   "stato": {
     "Ministero della Salute": 2,
-    "Istituto Superiore di Sanità": 15,
+    "Istituto Superiore di Sanità": 14,
     "ISS EpiCentro": 6,
     "ECDC (in inglese)": 1,
     "ANSA Salute": 2
