@@ -1,6 +1,6 @@
 /* Notizie del giorno, generate automaticamente dagli script. */
 window.QO_DATI = {
-  "aggiornato": "2026-11-29T14:12:52.315Z",
+  "aggiornato": "2026-11-29T22:08:28.954Z",
   "notizie": [
     {
       "titolo": "Sorveglianza RespiVirNet, nell'ultima settimana 532mila casi di Infezioni Respiratorie Acute",
@@ -31,25 +31,25 @@ window.QO_DATI = {
       "tipo": "ufficiale"
     },
     {
-      "titolo": "Sonno, umore e digestione, i sintomi del Parkinson che vanno oltre il tremore",
-      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/11/28/sonno-umore-e-digestione-i-sintomi-del-parkinson-che-vanno-oltre-il-tremore_46ccc4cb-cc8f-4213-be62-381411fe4c8a.html",
-      "data": "2026-11-28T20:23:42.000Z",
+      "titolo": "Quattordicenne morta, l'esperto: 'Chi è allergico porti con sé l'adrenalina'",
+      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/11/29/14enne-morta-esperto-chi-e-allergico-porti-con-se-adrenalina_b7017e7a-c5b5-48a3-9552-ce4eee2fbd5c.html",
+      "data": "2026-11-29T20:32:21.000Z",
       "fonte": "ANSA Salute",
       "tipo": "stampa"
     },
     {
-      "titolo": "Virus respiratorio sinciziale, appello per vaccini ad anziani e fragili",
-      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/11/28/virus-respiratorio-sinciziale-appello-per-vaccini-ad-anziani-e-fragili_bd233708-6ac0-47da-90bf-1385f219f081.html",
-      "data": "2026-11-28T11:36:42.000Z",
+      "titolo": "Sonno, umore e digestione, i sintomi del Parkinson che vanno oltre il tremore",
+      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/11/28/sonno-umore-e-digestione-i-sintomi-del-parkinson-che-vanno-oltre-il-tremore_46ccc4cb-cc8f-4213-be62-381411fe4c8a.html",
+      "data": "2026-11-28T20:23:42.000Z",
       "fonte": "ANSA Salute",
       "tipo": "stampa"
     }
   ],
   "stato": {
     "Ministero della Salute": 2,
-    "Istituto Superiore di Sanità": 14,
+    "Istituto Superiore di Sanità": 13,
     "ISS EpiCentro": 6,
     "ECDC (in inglese)": 1,
-    "ANSA Salute": 2
+    "ANSA Salute": 3
   }
 };
