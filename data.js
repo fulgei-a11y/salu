@@ -1,6 +1,6 @@
 /* Notizie del giorno, generate automaticamente dagli script. */
 window.QO_DATI = {
-  "aggiornato": "2026-11-29T22:08:28.954Z",
+  "aggiornato": "2026-11-30T16:52:22.061Z",
   "notizie": [
     {
       "titolo": "Sorveglianza RespiVirNet, nell'ultima settimana 532mila casi di Infezioni Respiratorie Acute",
@@ -24,32 +24,32 @@ window.QO_DATI = {
       "tipo": "ufficiale"
     },
     {
-      "titolo": "Cipolle maggioline al balsamico · Peperoni sigaretta in agrodolce · Pesto di cavolo nero",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONG5nd2F4S2VmMVpQZUFxUWdqczF6SjlYYmQtU2NDN01LdHhOdlZaNXdJUVo1ZXZnR09JdFYzR2Z0UnpyNmZzUnJ0NVFCNVRpcjZZa3BBeDFpVnBSemlvSXR6UEtVQTZVa2x0ZTVHMkhONHRzNHYwdTByUVppQmdDZ2QyMmdta2dHQnVKT003cWlqaDFmX2NoQ2RQNkNpTVFGNVdSdHV4SjVRR2dvbmNFYmVtRjBia1ppdW1WN2JhbkhxSTNmM1Vmb1ZJNjE?oc=5",
-      "data": "2026-11-25T15:34:42.000Z",
-      "fonte": "Ministero della Salute",
+      "titolo": "La popolazione diabetica adulta nelle Marche",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOd1QtaGVzZmNzeGwwWEdGN1BBeklUWVlRZEw4U25vWVpHTDZVeEpDTTQyemlDVnFON21zMFVjWnVMa2YyWmNHZ3Q2NnMyTTBGNlc2c09JU0JCYlB1TzdWbWxuNlhsbnQ3cGNoY1lOeDZkdmdTenh1S185WW05NU1XMWxpMXI3ZFoyWk9JVE80V09xcFly?oc=5",
+      "data": "2026-11-19T17:07:53.000Z",
+      "fonte": "ISS EpiCentro",
       "tipo": "ufficiale"
     },
     {
-      "titolo": "Quattordicenne morta, l'esperto: 'Chi è allergico porti con sé l'adrenalina'",
-      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/11/29/14enne-morta-esperto-chi-e-allergico-porti-con-se-adrenalina_b7017e7a-c5b5-48a3-9552-ce4eee2fbd5c.html",
-      "data": "2026-11-29T20:32:21.000Z",
+      "titolo": "Riccardi, primi dati Rete oncologica Fvg confermano la validità delle scelte",
+      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/11/30/riccardi-primi-dati-rete-oncologica-fvg-confermano-la-validita-delle-scelte_0e2ef404-07f2-421b-9304-3b637830b1c4.html",
+      "data": "2026-11-30T15:22:21.000Z",
       "fonte": "ANSA Salute",
       "tipo": "stampa"
     },
     {
-      "titolo": "Sonno, umore e digestione, i sintomi del Parkinson che vanno oltre il tremore",
-      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/11/28/sonno-umore-e-digestione-i-sintomi-del-parkinson-che-vanno-oltre-il-tremore_46ccc4cb-cc8f-4213-be62-381411fe4c8a.html",
-      "data": "2026-11-28T20:23:42.000Z",
+      "titolo": "Spallanzani, per diagnosi tardive 9.000 hanno il virus Hiv senza saperlo",
+      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/11/30/spallanzani-per-diagnosi-tardive-9.000-hanno-il-virus-hiv-senza-saperlo_aa652c22-2380-40fb-8c78-bbab91741d7f.html",
+      "data": "2026-11-30T15:15:02.000Z",
       "fonte": "ANSA Salute",
       "tipo": "stampa"
     }
   ],
   "stato": {
-    "Ministero della Salute": 2,
-    "Istituto Superiore di Sanità": 13,
+    "Ministero della Salute": 1,
+    "Istituto Superiore di Sanità": 14,
     "ISS EpiCentro": 6,
     "ECDC (in inglese)": 1,
-    "ANSA Salute": 3
+    "ANSA Salute": 7
   }
 };
