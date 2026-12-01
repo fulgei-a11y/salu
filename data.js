@@ -1,6 +1,6 @@
 /* Notizie del giorno, generate automaticamente dagli script. */
 window.QO_DATI = {
-  "aggiornato": "2026-11-30T16:52:22.061Z",
+  "aggiornato": "2026-12-01T05:44:50.337Z",
   "notizie": [
     {
       "titolo": "Sorveglianza RespiVirNet, nell'ultima settimana 532mila casi di Infezioni Respiratorie Acute",
@@ -17,9 +17,9 @@ window.QO_DATI = {
       "tipo": "ufficiale"
     },
     {
-      "titolo": "\"Alcohol and Violence Against Women\": la campagna di comunicazione dell’OMS Europa sul legame tra alcol e violenza contro le donne",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE43ZmNld05yUWl3WWZHSG9oMWRRbmQyZmNQTGNpNFpEeG5IU1pEcHpmUGt3SUx6ckNqZVZ4ZGNMa01YTFhtX0RGeTRYUlM3OWluX0RCQlNWX3JjdkdUXzc3V0pPVFpDNElCM3UtREVJU0xuVjc5RmpvVVN4QkNoUQ?oc=5",
-      "data": "2026-11-26T13:12:24.000Z",
+      "titolo": "Proteggere bambini e bambine dal marketing dei cibi non salutari: la nuova regolamentazione in Norvegia",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOXJCczFSUUkyQmdpaklvcHRGS21oMjJhc0hFTVpiYjlTVndCYjRFQ0h2VmJnUHBDNWF5RWJldGVRWVJlT1V6TkhJM2JOU0NMY2hCXzU5ZXc5d2VGQ01wM2ROaWRhd0dnNEV0MnotYUZ2Vkp6bThkM0NfQlh3RDVMRzdOSm81UVA0RTRneUxwbw?oc=5",
+      "data": "2026-11-26T08:00:00.000Z",
       "fonte": "ISS EpiCentro",
       "tipo": "ufficiale"
     },
@@ -31,25 +31,25 @@ window.QO_DATI = {
       "tipo": "ufficiale"
     },
     {
-      "titolo": "Riccardi, primi dati Rete oncologica Fvg confermano la validità delle scelte",
-      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/11/30/riccardi-primi-dati-rete-oncologica-fvg-confermano-la-validita-delle-scelte_0e2ef404-07f2-421b-9304-3b637830b1c4.html",
-      "data": "2026-11-30T15:22:21.000Z",
+      "titolo": "In Italia 6 diagnosi Hiv su 10 in ritardo e 150mila con virus, la giornata mondiale",
+      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/11/30/in-italia-6-diagnosi-hiv-su-10-in-ritardo-e-150mila-con-virus-la-giornata-mondiale_db218a33-23e7-45f9-bf16-19bf8f7c1f12.html",
+      "data": "2026-11-30T19:35:25.000Z",
       "fonte": "ANSA Salute",
       "tipo": "stampa"
     },
     {
       "titolo": "Spallanzani, per diagnosi tardive 9.000 hanno il virus Hiv senza saperlo",
       "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/11/30/spallanzani-per-diagnosi-tardive-9.000-hanno-il-virus-hiv-senza-saperlo_aa652c22-2380-40fb-8c78-bbab91741d7f.html",
-      "data": "2026-11-30T15:15:02.000Z",
+      "data": "2026-11-30T19:12:11.000Z",
       "fonte": "ANSA Salute",
       "tipo": "stampa"
     }
   ],
   "stato": {
     "Ministero della Salute": 1,
-    "Istituto Superiore di Sanità": 14,
+    "Istituto Superiore di Sanità": 13,
     "ISS EpiCentro": 6,
     "ECDC (in inglese)": 1,
-    "ANSA Salute": 7
+    "ANSA Salute": 12
   }
 };
