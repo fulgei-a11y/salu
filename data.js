@@ -1,7 +1,14 @@
 /* Notizie del giorno, generate automaticamente dagli script. */
 window.QO_DATI = {
-  "aggiornato": "2026-12-01T05:44:50.337Z",
+  "aggiornato": "2026-12-01T23:49:54.068Z",
   "notizie": [
+    {
+      "titolo": "Piano Nazionale Benessere Animale 2025 (PNBA)",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaE5tUHZNQWpQQUUtOE91TTZPTm55VVZ0cjBxc0h4X2hTNWN0YzczQ1N3MUhGQ1ltZ3VRUmhsbkp6Vjh2Wnpka0RXejVNUnNvRURRNHFBYUhoTndJVFRhWUViOWxRVmpuZkFzSmlOcTRtYXhwVFhUZU1ibDQtTGRyYWNkXzZiMmZza1Q4WUFHZVl4SUd3aFE?oc=5",
+      "data": "2026-12-01T13:44:29.000Z",
+      "fonte": "Ministero della Salute",
+      "tipo": "ufficiale"
+    },
     {
       "titolo": "Sorveglianza RespiVirNet, nell'ultima settimana 532mila casi di Infezioni Respiratorie Acute",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYmdjaGhRcWtmc0pCMFJtVXlwWi1Qc2F6S2M3eE1qWThjWk5Hb0RvWDNZS0xfM1VqN19FTzNQU1N5NWtUYXNzejBtcTJuM0tzLUx5SXZFRWFHaDZBSWhZV1RUN2k0WGQ1T1E4T0c4S3BBcHFqZk94WDFmQ1NYeThVQktXekMteWN5SmJMSjhpbUVRSVJ3aW5XOWdQUmRZVXpNczA4M1RraU8tR1FSeDYtSWV3?oc=5",
@@ -24,32 +31,25 @@ window.QO_DATI = {
       "tipo": "ufficiale"
     },
     {
-      "titolo": "La popolazione diabetica adulta nelle Marche",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOd1QtaGVzZmNzeGwwWEdGN1BBeklUWVlRZEw4U25vWVpHTDZVeEpDTTQyemlDVnFON21zMFVjWnVMa2YyWmNHZ3Q2NnMyTTBGNlc2c09JU0JCYlB1TzdWbWxuNlhsbnQ3cGNoY1lOeDZkdmdTenh1S185WW05NU1XMWxpMXI3ZFoyWk9JVE80V09xcFly?oc=5",
-      "data": "2026-11-19T17:07:53.000Z",
-      "fonte": "ISS EpiCentro",
-      "tipo": "ufficiale"
-    },
-    {
-      "titolo": "In Italia 6 diagnosi Hiv su 10 in ritardo e 150mila con virus, la giornata mondiale",
-      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/11/30/in-italia-6-diagnosi-hiv-su-10-in-ritardo-e-150mila-con-virus-la-giornata-mondiale_db218a33-23e7-45f9-bf16-19bf8f7c1f12.html",
-      "data": "2026-11-30T19:35:25.000Z",
+      "titolo": "La glicemia non ama l'inverno, arriva decalogo Società diabetologia",
+      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/01/la-glicemia-non-ama-linverno-arriva-decalogo-societa-diabetologia_7b38dfdc-dc31-4db7-82e5-387b0d082aa2.html",
+      "data": "2026-12-01T17:14:57.000Z",
       "fonte": "ANSA Salute",
       "tipo": "stampa"
     },
     {
-      "titolo": "Spallanzani, per diagnosi tardive 9.000 hanno il virus Hiv senza saperlo",
-      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/11/30/spallanzani-per-diagnosi-tardive-9.000-hanno-il-virus-hiv-senza-saperlo_aa652c22-2380-40fb-8c78-bbab91741d7f.html",
-      "data": "2026-11-30T19:12:11.000Z",
+      "titolo": "Screening ed esami gratuiti, il 4 dicembre al ministero il villaggio della salute di Asl Roma 2",
+      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/01/screening-ed-esami-il-4-dicembre-al-ministero-il-villaggio-della-salute-di-asl-roma-2_8a29debd-002c-4c2a-a8de-c212c931fb19.html",
+      "data": "2026-12-01T16:50:43.000Z",
       "fonte": "ANSA Salute",
       "tipo": "stampa"
     }
   ],
   "stato": {
-    "Ministero della Salute": 1,
-    "Istituto Superiore di Sanità": 13,
+    "Ministero della Salute": 2,
+    "Istituto Superiore di Sanità": 12,
     "ISS EpiCentro": 6,
     "ECDC (in inglese)": 1,
-    "ANSA Salute": 12
+    "ANSA Salute": 22
   }
 };
