@@ -1,18 +1,18 @@
 /* Notizie del giorno, generate automaticamente dagli script. */
 window.QO_DATI = {
-  "aggiornato": "2026-12-02T13:04:35.980Z",
+  "aggiornato": "2026-12-03T04:58:45.220Z",
   "notizie": [
+    {
+      "titolo": "Tabella 1 – Le intolleranze farmacologiche molecola cibi in cui è presente sintomi dell’intolleranza amine vasoattive ista",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOT28ydkhscDJnQ0xXMXpXUXlvTmFMakNfVHVocE8xTHFUblVwY2ZQQjlrYm1pZTBMcHlpQXNfRHU2VlVzMHY1Sm5pcW1mWmpNRm0yajNZU3hjWXFWTTBLY3N3SFMybXIwVzBvY0F2TG8tZHZiOXFZQUJLaUdadVY2MVZRNE1mNTJ2NkpTdE5LV3h1WExNVTdHMUJ3?oc=5",
+      "data": "2026-12-02T16:56:56.000Z",
+      "fonte": "ISS EpiCentro",
+      "tipo": "ufficiale"
+    },
     {
       "titolo": "Piano Nazionale Benessere Animale 2025 (PNBA)",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaE5tUHZNQWpQQUUtOE91TTZPTm55VVZ0cjBxc0h4X2hTNWN0YzczQ1N3MUhGQ1ltZ3VRUmhsbkp6Vjh2Wnpka0RXejVNUnNvRURRNHFBYUhoTndJVFRhWUViOWxRVmpuZkFzSmlOcTRtYXhwVFhUZU1ibDQtTGRyYWNkXzZiMmZza1Q4WUFHZVl4SUd3aFE?oc=5",
       "data": "2026-12-01T13:44:29.000Z",
-      "fonte": "Ministero della Salute",
-      "tipo": "ufficiale"
-    },
-    {
-      "titolo": "Infezioni sessualmente trasmesse, presentata la campagna di comunicazione “Non affidarti alla fortuna!”",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUHFKaTZHNFEycm02U1QxeEJkMFJqQnY0ckZvZmVWR2czd25vcUZxNy1NREZVNUx1RVdDTEl6c25RX3NrS3BqZXJQd3FNck5rd196RUFZWXBTTmRRZEFrTm00N1pDSk43YmxpeEhHYkpzUGE2TnUzaWtMSDhRZXFiaVJabHNZVU5saTRlLTRUbkw5NWRmSEtLUkxkRDFnemlf?oc=5",
-      "data": "2026-12-01T08:09:16.000Z",
       "fonte": "Ministero della Salute",
       "tipo": "ufficiale"
     },
@@ -31,25 +31,25 @@ window.QO_DATI = {
       "tipo": "ufficiale"
     },
     {
-      "titolo": "Tumore, Agenas 'ancora pazienti operati in ospedali che fanno pochi interventi'",
-      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/02/tumore-agenas-ancora-pazienti-operati-in-ospedali-che-fanno-pochi-interventi_60b221ec-0225-44f4-96c7-c57e05cb3a5a.html",
-      "data": "2026-12-02T10:21:21.000Z",
+      "titolo": "Sport e prevenzione, l'Iss avvia uno studio sui benefici del golf per la salute",
+      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/02/sport-e-prevenzione-liss-avvia-uno-studio-sui-benefici-del-golf_a542e840-62a8-4b2b-a15d-aca1b3a071fd.html",
+      "data": "2026-12-02T17:04:40.000Z",
       "fonte": "ANSA Salute",
       "tipo": "stampa"
     },
     {
-      "titolo": "Tumore del seno, l'Ia scopre le donne ad alto rischio",
-      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/01/tumore-del-seno-ia-scopre-le-donne-ad-alto-rischio-in-mammografie_b1b90373-2520-4348-b1a2-588e78a9593a.html",
-      "data": "2026-12-02T10:00:21.000Z",
+      "titolo": "Tumore, Agenas 'ancora pazienti operati in ospedali che fanno pochi interventi'",
+      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/ospedali_italiani/2026/12/02/tumore-agenas-ancora-pazienti-operati-in-ospedali-che-fanno-pochi-interventi_de9ca323-5a3e-40d6-9afa-0e9b5a7c02a0.html",
+      "data": "2026-12-02T14:54:21.000Z",
       "fonte": "ANSA Salute",
       "tipo": "stampa"
     }
   ],
   "stato": {
-    "Ministero della Salute": 3,
-    "Istituto Superiore di Sanità": 12,
+    "Ministero della Salute": 2,
+    "Istituto Superiore di Sanità": 10,
     "ISS EpiCentro": 7,
     "ECDC (in inglese)": 1,
-    "ANSA Salute": 22
+    "ANSA Salute": 19
   }
 };
