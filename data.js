@@ -1,6 +1,6 @@
 /* Notizie del giorno, generate automaticamente dagli script. */
 window.QO_DATI = {
-  "aggiornato": "2026-12-03T04:58:45.220Z",
+  "aggiornato": "2026-12-03T17:14:24.848Z",
   "notizie": [
     {
       "titolo": "Tabella 1 – Le intolleranze farmacologiche molecola cibi in cui è presente sintomi dell’intolleranza amine vasoattive ista",
@@ -31,25 +31,25 @@ window.QO_DATI = {
       "tipo": "ufficiale"
     },
     {
-      "titolo": "Sport e prevenzione, l'Iss avvia uno studio sui benefici del golf per la salute",
-      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/02/sport-e-prevenzione-liss-avvia-uno-studio-sui-benefici-del-golf_a542e840-62a8-4b2b-a15d-aca1b3a071fd.html",
-      "data": "2026-12-02T17:04:40.000Z",
+      "titolo": ">ANSA-FOCUS/Presidente oncologi, 'passo avanti per 3mila pazienti l'anno'",
+      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/03/ansa-focuspresidente-oncologi-passo-avanti-per-3mila-pazienti-lanno_e8285a18-de51-40fd-b05e-69fcaf07651a.html",
+      "data": "2026-12-03T17:01:01.000Z",
       "fonte": "ANSA Salute",
       "tipo": "stampa"
     },
     {
-      "titolo": "Tumore, Agenas 'ancora pazienti operati in ospedali che fanno pochi interventi'",
-      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/ospedali_italiani/2026/12/02/tumore-agenas-ancora-pazienti-operati-in-ospedali-che-fanno-pochi-interventi_de9ca323-5a3e-40d6-9afa-0e9b5a7c02a0.html",
-      "data": "2026-12-02T14:54:21.000Z",
+      "titolo": "Aziende ospedaliere, estendere il modello diabete ad altre cronicità",
+      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/ospedali_italiani/2026/12/03/aziende-ospedaliere-estendere-il-modello-diabete-ad-altre-cronicita_a6b501b1-f360-40b9-8d97-cced8377d079.html",
+      "data": "2026-12-03T16:43:51.000Z",
       "fonte": "ANSA Salute",
       "tipo": "stampa"
     }
   ],
   "stato": {
-    "Ministero della Salute": 2,
+    "Ministero della Salute": 3,
     "Istituto Superiore di Sanità": 10,
-    "ISS EpiCentro": 7,
+    "ISS EpiCentro": 6,
     "ECDC (in inglese)": 1,
-    "ANSA Salute": 19
+    "ANSA Salute": 18
   }
 };
