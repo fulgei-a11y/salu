@@ -1,6 +1,6 @@
 /* Notizie del giorno, generate automaticamente dagli script. */
 window.QO_DATI = {
-  "aggiornato": "2026-12-05T14:19:08.814Z",
+  "aggiornato": "2026-12-05T22:16:09.784Z",
   "notizie": [
     {
       "titolo": "Ebola disease: Multi-country outbreak 2026",
@@ -47,9 +47,9 @@ window.QO_DATI = {
   ],
   "stato": {
     "Ministero della Salute": 6,
-    "Istituto Superiore di Sanità": 7,
-    "ISS EpiCentro": 7,
+    "Istituto Superiore di Sanità": 6,
+    "ISS EpiCentro": 6,
     "ECDC (in inglese)": 1,
-    "ANSA Salute": 17
+    "ANSA Salute": 9
   }
 };
