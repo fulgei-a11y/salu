@@ -1,6 +1,6 @@
 /* Notizie del giorno, generate automaticamente dagli script. */
 window.QO_DATI = {
-  "aggiornato": "2026-12-08T04:17:17.373Z",
+  "aggiornato": "2026-12-08T16:39:41.888Z",
   "notizie": [
     {
       "titolo": "Ebola disease: Multi-country outbreak 2026",
@@ -32,17 +32,24 @@ window.QO_DATI = {
     },
     {
       "titolo": "Sintomi fraintesi e rischi specifici, l'infarto è più subdolo per le donne",
-      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/07/ansa-box-sintomi-fraintesi-e-rischi-specifici-infarto-piu-subdolo-per_1788c152-81f6-434a-920b-bae75e6a77cd.html",
-      "data": "2026-12-07T18:53:46.000Z",
+      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/08/sintomi-fraintesi-e-rischi-specifici-linfarto-e-piu-subdolo-per-le-donne_1788c152-81f6-434a-920b-bae75e6a77cd.html",
+      "data": "2026-12-08T15:51:56.000Z",
+      "fonte": "ANSA Salute",
+      "tipo": "stampa"
+    },
+    {
+      "titolo": "Grandi arterie del cuore collegate al contrario, salvato alle Molinette",
+      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/08/grandi-arterie-del-cuore-collegate-al-contrario-salvato-alle-molinette_6c62ae8a-20c0-4f11-84a8-0e6a4677d0a7.html",
+      "data": "2026-12-08T11:58:00.000Z",
       "fonte": "ANSA Salute",
       "tipo": "stampa"
     }
   ],
   "stato": {
     "Ministero della Salute": 8,
-    "Istituto Superiore di Sanità": 5,
-    "ISS EpiCentro": 5,
+    "Istituto Superiore di Sanità": 3,
+    "ISS EpiCentro": 4,
     "ECDC (in inglese)": 1,
-    "ANSA Salute": 1
+    "ANSA Salute": 2
   }
 };
