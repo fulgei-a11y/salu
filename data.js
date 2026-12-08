@@ -1,6 +1,6 @@
 /* Notizie del giorno, generate automaticamente dagli script. */
 window.QO_DATI = {
-  "aggiornato": "2026-12-07T16:56:44.961Z",
+  "aggiornato": "2026-12-08T04:17:17.373Z",
   "notizie": [
     {
       "titolo": "Ebola disease: Multi-country outbreak 2026",
@@ -17,6 +17,13 @@ window.QO_DATI = {
       "tipo": "ufficiale"
     },
     {
+      "titolo": "Stati Generali della Prevenzione 2026. Schillaci “La prevenzione è il farmaco più potente, è uno sguardo rivolto al presente, ma soprattutto al…",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQY19jMnUyQUFNdkZkdjNiRW0xbGFTaUtaWndYVGJyTngwS3Z5bXlLZXNEMEt2d1RrdGdDREotN3NJTEd6dmhpRlVGa3hjSDVMa01XLU9LLVZwc0JWUFRIMG00SWRaaklsVWszUE1JLVN5X0lOaVpJWElFUkdkeEZfUkdqVFlwQTNJMmhmek4zUmdwVVp0bU5nejNoUG95Sy1SODZNR0p3czVmSGlPZElrWFFQR3U4TzB2YzB5N3ZzYW1MMVcyT0ZzUng4NFJZeFVHZzFUMjRZQ0NzREVXZWE0NEo2NEdVSDg5em9XLVNyS01CWkdKdTdsV1lfUnpBQQ?oc=5",
+      "data": "2026-12-04T08:00:00.000Z",
+      "fonte": "Ministero della Salute",
+      "tipo": "ufficiale"
+    },
+    {
       "titolo": "Stati Generali della Prevenzione 2026, un anno dopo",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSFFyWkQwLUJPRUYyaGx3RXBQOVFYSklUeHpLUTgtOGEzRzdNRzRBOE5nTm5HRVc5ZV80THlEem1yOFFvTDE3czd3djI3X2RTUTFQcnU5Q1ZsS2ItZ3ZGRndFZ1J6aXlsWEs0V2NoV09FZ3hTUFJoOUFLZS13dDVROUFuX3BrZ3BzbkZaUXAyZ0FRdnlmSWg5SVFVRVZfcTlFWkN4UjF2M3Nha3lQVmEtb2hyUjhQRktfZ21FSGVudzZlRU0?oc=5",
       "data": "2026-12-04T00:43:54.000Z",
@@ -24,32 +31,18 @@ window.QO_DATI = {
       "tipo": "ufficiale"
     },
     {
-      "titolo": "Parere CNSA - Sicurezza degli Alimenti per Soggetti Disfagici: sicurezza reologica, nutrizionale e tecnologica - Anna 2026",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNX1Z4Z0pQNC1zUzZJYlZrS1hZc0VKMC10cU9sYUx4YWlCbTFUU2ZVZDZRNTZFWWhZdWpQbWktdGpvWnZwbUNDUGd2UDRpdTRRdnZuMzZfYWFNNXJkd3ZNTy10blhabEpFWV9Ua3hjcVNadUZSdHQ2YkxfSmt2M0R1dklRcXhodkkxUzNMQzZJNXVWNWNxM0xSTW5VbVNQVVR3R2F5bjBZM2MyQTU4QVdmaXNicF9HT0xvOWRzZVdqSDY?oc=5",
-      "data": "2026-12-03T17:42:31.000Z",
-      "fonte": "Ministero della Salute",
-      "tipo": "ufficiale"
-    },
-    {
-      "titolo": "Tumore rene, possibile la diagnosi precoce dalla Tac con l'aiuto dell'IA",
-      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/04/tumore-rene-possibile-la-diagnosi-precoce-dalla-tac-con-laiuto-dellia_2780ceeb-0766-4848-8789-371b0dde2d34.html",
-      "data": "2026-12-04T17:43:04.000Z",
-      "fonte": "ANSA Salute",
-      "tipo": "stampa"
-    },
-    {
-      "titolo": "Schillaci, 'per prevenzione Hub nazionale, screening polmone e coordinamento Irccs'",
-      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/04/schillaci-per-prevenzione-hub-nazionale-screening-polmone-e-coordinamento-irccs_9753048e-de76-42b6-84cf-0713a945dbbe.html",
-      "data": "2026-12-04T17:38:38.000Z",
+      "titolo": "Sintomi fraintesi e rischi specifici, l'infarto è più subdolo per le donne",
+      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/07/ansa-box-sintomi-fraintesi-e-rischi-specifici-infarto-piu-subdolo-per_1788c152-81f6-434a-920b-bae75e6a77cd.html",
+      "data": "2026-12-07T18:53:46.000Z",
       "fonte": "ANSA Salute",
       "tipo": "stampa"
     }
   ],
   "stato": {
-    "Ministero della Salute": 6,
-    "Istituto Superiore di Sanità": 4,
+    "Ministero della Salute": 8,
+    "Istituto Superiore di Sanità": 5,
     "ISS EpiCentro": 5,
     "ECDC (in inglese)": 1,
-    "ANSA Salute": 9
+    "ANSA Salute": 1
   }
 };
