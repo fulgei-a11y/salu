@@ -1,6 +1,6 @@
 /* Notizie del giorno, generate automaticamente dagli script. */
 window.QO_DATI = {
-  "aggiornato": "2026-12-09T01:17:03.702Z",
+  "aggiornato": "2026-12-09T18:55:37.027Z",
   "notizie": [
     {
       "titolo": "Ebola disease: Multi-country outbreak 2026",
@@ -17,13 +17,6 @@ window.QO_DATI = {
       "tipo": "ufficiale"
     },
     {
-      "titolo": "Stati Generali della Prevenzione 2026. Schillaci “La prevenzione è il farmaco più potente, è uno sguardo rivolto al presente, ma soprattutto al…",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQY19jMnUyQUFNdkZkdjNiRW0xbGFTaUtaWndYVGJyTngwS3Z5bXlLZXNEMEt2d1RrdGdDREotN3NJTEd6dmhpRlVGa3hjSDVMa01XLU9LLVZwc0JWUFRIMG00SWRaaklsVWszUE1JLVN5X0lOaVpJWElFUkdkeEZfUkdqVFlwQTNJMmhmek4zUmdwVVp0bU5nejNoUG95Sy1SODZNR0p3czVmSGlPZElrWFFQR3U4TzB2YzB5N3ZzYW1MMVcyT0ZzUng4NFJZeFVHZzFUMjRZQ0NzREVXZWE0NEo2NEdVSDg5em9XLVNyS01CWkdKdTdsV1lfUnpBQQ?oc=5",
-      "data": "2026-12-04T08:00:00.000Z",
-      "fonte": "Ministero della Salute",
-      "tipo": "ufficiale"
-    },
-    {
       "titolo": "Stati Generali della Prevenzione 2026, un anno dopo",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSFFyWkQwLUJPRUYyaGx3RXBQOVFYSklUeHpLUTgtOGEzRzdNRzRBOE5nTm5HRVc5ZV80THlEem1yOFFvTDE3czd3djI3X2RTUTFQcnU5Q1ZsS2ItZ3ZGRndFZ1J6aXlsWEs0V2NoV09FZ3hTUFJoOUFLZS13dDVROUFuX3BrZ3BzbkZaUXAyZ0FRdnlmSWg5SVFVRVZfcTlFWkN4UjF2M3Nha3lQVmEtb2hyUjhQRktfZ21FSGVudzZlRU0?oc=5",
       "data": "2026-12-04T00:43:54.000Z",
@@ -31,25 +24,32 @@ window.QO_DATI = {
       "tipo": "ufficiale"
     },
     {
-      "titolo": "Sintomi fraintesi e rischi specifici, l'infarto è più subdolo per le donne",
-      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/08/sintomi-fraintesi-e-rischi-specifici-linfarto-e-piu-subdolo-per-le-donne_1788c152-81f6-434a-920b-bae75e6a77cd.html",
-      "data": "2026-12-08T15:51:56.000Z",
+      "titolo": "Parere CNSA - Sicurezza degli Alimenti per Soggetti Disfagici: sicurezza reologica, nutrizionale e tecnologica - Anna 2026",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNX1Z4Z0pQNC1zUzZJYlZrS1hZc0VKMC10cU9sYUx4YWlCbTFUU2ZVZDZRNTZFWWhZdWpQbWktdGpvWnZwbUNDUGd2UDRpdTRRdnZuMzZfYWFNNXJkd3ZNTy10blhabEpFWV9Ua3hjcVNadUZSdHQ2YkxfSmt2M0R1dklRcXhodkkxUzNMQzZJNXVWNWNxM0xSTW5VbVNQVVR3R2F5bjBZM2MyQTU4QVdmaXNicF9HT0xvOWRzZVdqSDY?oc=5",
+      "data": "2026-12-03T17:42:31.000Z",
+      "fonte": "Ministero della Salute",
+      "tipo": "ufficiale"
+    },
+    {
+      "titolo": "Gemmato, 'farmaco tumore pancreas non è salvavita ma aumenta tempi sopravvivenza'",
+      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/09/gemmato-farmaco-tumore-pancreas-non-e-salvavita-ma-aumenta-tempi-sopravvivenza_670dfd13-e6ba-4628-9939-4fd12cb82817.html",
+      "data": "2026-12-09T18:06:00.000Z",
       "fonte": "ANSA Salute",
       "tipo": "stampa"
     },
     {
-      "titolo": "Grandi arterie del cuore collegate al contrario, salvato alle Molinette",
-      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/08/grandi-arterie-del-cuore-collegate-al-contrario-salvato-alle-molinette_6c62ae8a-20c0-4f11-84a8-0e6a4677d0a7.html",
-      "data": "2026-12-08T11:58:00.000Z",
+      "titolo": "Nella Casa della Comunità di Sestu apre l'ambulatorio di Diabetologia",
+      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/09/nella-casa-della-comunita-di-sestu-apre-lambulatorio-di-diabetologia_99eb1a9f-1ce6-4161-aa5e-fcbc0b08f6c0.html",
+      "data": "2026-12-09T14:55:49.000Z",
       "fonte": "ANSA Salute",
       "tipo": "stampa"
     }
   ],
   "stato": {
-    "Ministero della Salute": 7,
-    "Istituto Superiore di Sanità": 3,
+    "Ministero della Salute": 5,
+    "Istituto Superiore di Sanità": 5,
     "ISS EpiCentro": 5,
     "ECDC (in inglese)": 1,
-    "ANSA Salute": 2
+    "ANSA Salute": 8
   }
 };
