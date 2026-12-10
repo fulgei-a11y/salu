@@ -1,11 +1,18 @@
 /* Notizie del giorno, generate automaticamente dagli script. */
 window.QO_DATI = {
-  "aggiornato": "2026-12-10T05:40:54.693Z",
+  "aggiornato": "2026-12-10T20:50:46.377Z",
   "notizie": [
     {
-      "titolo": "Ebola disease: Multi-country outbreak 2026",
-      "url": "https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026",
-      "data": "2026-12-04T16:36:21.000Z",
+      "titolo": "In Italia fino a 53mila persone con Demenza a Esordio Precoce, al via i lavori per le prime buone pratiche Clinico-Assistenziali Organizzative",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQVzJOWkR4dE5KWWtwUDBVVnhRNFQ2OWppOS1lNUdRZ2hGMVRlMFNlZTREQTFHNXlIM25OQUhFTHV0R3pnLXlTcG02cmc2Q3FxdDAwZWQ1aFVSbnFfU3gwb216c1l4MnF6NUhMWEdMblljdmxBVUhVd3UwRjhYcy1CYThGMENXOXF1U05YcUJmYzE3TWFCQWdkWjIzb1RaYUJ5UkNDR2hiUHE4NFlCV29mLTBha19WRlpTczA2MUVvVnpjQXEyLWJlMm90ZnZhMV9ySURkVUFBUnlHWW45aEhuMDc5bFg4akV4Zjg4MEZjS0RTYlla?oc=5",
+      "data": "2026-12-10T13:20:06.000Z",
+      "fonte": "Istituto Superiore di Sanità",
+      "tipo": "ufficiale"
+    },
+    {
+      "titolo": "Salmonella in eggs remains a leading cause of foodborne outbreaks in the EU",
+      "url": "https://www.ecdc.europa.eu/en/news-events/salmonella-eggs-remains-leading-cause-foodborne-outbreaks-eu",
+      "data": "2026-12-10T09:58:32.000Z",
       "fonte": "ECDC (in inglese)",
       "tipo": "ufficiale"
     },
@@ -17,39 +24,32 @@ window.QO_DATI = {
       "tipo": "ufficiale"
     },
     {
-      "titolo": "Parere CNSA - Sicurezza degli Alimenti per Soggetti Disfagici: sicurezza reologica, nutrizionale e tecnologica - Anna 2026",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNX1Z4Z0pQNC1zUzZJYlZrS1hZc0VKMC10cU9sYUx4YWlCbTFUU2ZVZDZRNTZFWWhZdWpQbWktdGpvWnZwbUNDUGd2UDRpdTRRdnZuMzZfYWFNNXJkd3ZNTy10blhabEpFWV9Ua3hjcVNadUZSdHQ2YkxfSmt2M0R1dklRcXhodkkxUzNMQzZJNXVWNWNxM0xSTW5VbVNQVVR3R2F5bjBZM2MyQTU4QVdmaXNicF9HT0xvOWRzZVdqSDY?oc=5",
-      "data": "2026-12-03T17:42:31.000Z",
+      "titolo": "Stati Generali della Prevenzione 2026. Schillaci “La prevenzione è il farmaco più potente, è uno sguardo rivolto al presente, ma soprattutto al…",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQY19jMnUyQUFNdkZkdjNiRW0xbGFTaUtaWndYVGJyTngwS3Z5bXlLZXNEMEt2d1RrdGdDREotN3NJTEd6dmhpRlVGa3hjSDVMa01XLU9LLVZwc0JWUFRIMG00SWRaaklsVWszUE1JLVN5X0lOaVpJWElFUkdkeEZfUkdqVFlwQTNJMmhmek4zUmdwVVp0bU5nejNoUG95Sy1SODZNR0p3czVmSGlPZElrWFFQR3U4TzB2YzB5N3ZzYW1MMVcyT0ZzUng4NFJZeFVHZzFUMjRZQ0NzREVXZWE0NEo2NEdVSDg5em9XLVNyS01CWkdKdTdsV1lfUnpBQQ?oc=5",
+      "data": "2026-12-04T08:00:00.000Z",
       "fonte": "Ministero della Salute",
       "tipo": "ufficiale"
     },
     {
-      "titolo": "Tabella 1 – Le intolleranze farmacologiche molecola cibi in cui è presente sintomi dell’intolleranza amine vasoattive ista",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOT28ydkhscDJnQ0xXMXpXUXlvTmFMakNfVHVocE8xTHFUblVwY2ZQQjlrYm1pZTBMcHlpQXNfRHU2VlVzMHY1Sm5pcW1mWmpNRm0yajNZU3hjWXFWTTBLY3N3SFMybXIwVzBvY0F2TG8tZHZiOXFZQUJLaUdadVY2MVZRNE1mNTJ2NkpTdE5LV3h1WExNVTdHMUJ3?oc=5",
-      "data": "2026-12-02T16:56:56.000Z",
-      "fonte": "ISS EpiCentro",
-      "tipo": "ufficiale"
-    },
-    {
-      "titolo": "Sotto stress il nostro corpo si coordina con quello di chi ci sta accanto",
-      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/09/sotto-stress-il-nostro-corpo-si-coordina-con-quello-di-chi-ci-sta-accanto_8cce3eec-189b-423e-aa32-d47a8f4f7839.html",
-      "data": "2026-12-09T22:52:28.000Z",
+      "titolo": "Tumore al seno in fase iniziale, benefici duraturi a sei anni da terapia mirata",
+      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/10/tumore-al-seno-in-fase-iniziale-benefici-duraturi-a-sei-anni-da-terapia-mirata_13a6850d-c959-4c8d-95cf-fe3af938c470.html",
+      "data": "2026-12-10T16:12:16.000Z",
       "fonte": "ANSA Salute",
       "tipo": "stampa"
     },
     {
-      "titolo": "Gemmato, 'farmaco tumore pancreas non è salvavita ma aumenta tempi sopravvivenza'",
-      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/09/gemmato-farmaco-tumore-pancreas-non-e-salvavita-ma-aumenta-tempi-sopravvivenza_670dfd13-e6ba-4628-9939-4fd12cb82817.html",
-      "data": "2026-12-09T18:06:00.000Z",
+      "titolo": "Tumore al seno, test genomici possono ridurre del 35% la chemioterapia",
+      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/10/tumore-al-seno-test-genomici-tagliano-del-35-la-chemioterapia_6d916265-82a7-4fe2-93e0-c09be10a486f.html",
+      "data": "2026-12-10T16:11:59.000Z",
       "fonte": "ANSA Salute",
       "tipo": "stampa"
     }
   ],
   "stato": {
-    "Ministero della Salute": 5,
-    "Istituto Superiore di Sanità": 5,
-    "ISS EpiCentro": 6,
-    "ECDC (in inglese)": 1,
-    "ANSA Salute": 8
+    "Ministero della Salute": 4,
+    "Istituto Superiore di Sanità": 6,
+    "ISS EpiCentro": 7,
+    "ECDC (in inglese)": 2,
+    "ANSA Salute": 12
   }
 };
