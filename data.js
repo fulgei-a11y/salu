@@ -1,6 +1,6 @@
 /* Notizie del giorno, generate automaticamente dagli script. */
 window.QO_DATI = {
-  "aggiornato": "2026-12-10T20:50:46.377Z",
+  "aggiornato": "2026-12-11T07:35:32.330Z",
   "notizie": [
     {
       "titolo": "In Italia fino a 53mila persone con Demenza a Esordio Precoce, al via i lavori per le prime buone pratiche Clinico-Assistenziali Organizzative",
@@ -47,7 +47,7 @@ window.QO_DATI = {
   ],
   "stato": {
     "Ministero della Salute": 4,
-    "Istituto Superiore di Sanità": 6,
+    "Istituto Superiore di Sanità": 9,
     "ISS EpiCentro": 7,
     "ECDC (in inglese)": 2,
     "ANSA Salute": 12
