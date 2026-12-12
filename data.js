@@ -1,6 +1,6 @@
 /* Notizie del giorno, generate automaticamente dagli script. */
 window.QO_DATI = {
-  "aggiornato": "2026-12-12T07:39:35.409Z",
+  "aggiornato": "2026-12-12T20:42:07.136Z",
   "notizie": [
     {
       "titolo": "RespiVirNet: lieve crescita per le infezioni respiratorie acute, sfiorati i 4 milioni di casi dall'inizio della sorveglianza",
@@ -48,8 +48,8 @@ window.QO_DATI = {
   "stato": {
     "Ministero della Salute": 5,
     "Istituto Superiore di Sanità": 8,
-    "ISS EpiCentro": 7,
+    "ISS EpiCentro": 8,
     "ECDC (in inglese)": 2,
-    "ANSA Salute": 13
+    "ANSA Salute": 6
   }
 };
