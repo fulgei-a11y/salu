@@ -1,6 +1,6 @@
 /* Notizie del giorno, generate automaticamente dagli script. */
 window.QO_DATI = {
-  "aggiornato": "2026-12-11T21:55:59.824Z",
+  "aggiornato": "2026-12-12T07:39:35.409Z",
   "notizie": [
     {
       "titolo": "RespiVirNet: lieve crescita per le infezioni respiratorie acute, sfiorati i 4 milioni di casi dall'inizio della sorveglianza",
@@ -24,9 +24,9 @@ window.QO_DATI = {
       "tipo": "ufficiale"
     },
     {
-      "titolo": "Stati Generali della Prevenzione 2026. Schillaci “La prevenzione è il farmaco più potente, è uno sguardo rivolto al presente, ma soprattutto al…",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQY19jMnUyQUFNdkZkdjNiRW0xbGFTaUtaWndYVGJyTngwS3Z5bXlLZXNEMEt2d1RrdGdDREotN3NJTEd6dmhpRlVGa3hjSDVMa01XLU9LLVZwc0JWUFRIMG00SWRaaklsVWszUE1JLVN5X0lOaVpJWElFUkdkeEZfUkdqVFlwQTNJMmhmek4zUmdwVVp0bU5nejNoUG95Sy1SODZNR0p3czVmSGlPZElrWFFQR3U4TzB2YzB5N3ZzYW1MMVcyT0ZzUng4NFJZeFVHZzFUMjRZQ0NzREVXZWE0NEo2NEdVSDg5em9XLVNyS01CWkdKdTdsV1lfUnpBQQ?oc=5",
-      "data": "2026-12-04T08:00:00.000Z",
+      "titolo": "Ccontrolli in tutta Italia sulla vendita di prodotti del tabacco, a base di nicotina e nuovi prodotti da inalazione mediante sigarette elettroniche e…",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUThDeDBmZWtPUW03SDdGMnE0UmVFUnRYdHlJOGVFSDhqYzRiODR4dlFMRDZYeWJvYTIxNVBJUU13ZzRsd1FJcjUySl9SRGx6ejIycWFIQWZ5SHU0MWV0T01OSllhX1l6U3doSEJJdjZWRHc4dFNiRUVtdWd0Zk1HOTdyQlBoMVM2WTJVZi1WcnlRUFpSNDh5UEhpV1Rmc0lFVTF2WjUzdk9nSk9XRUZQWU50cWF0VGpUcFdxTE5JLTVpeWh6dzJQelN1VQ?oc=5",
+      "data": "2026-12-10T08:00:00.000Z",
       "fonte": "Ministero della Salute",
       "tipo": "ufficiale"
     },
@@ -46,8 +46,8 @@ window.QO_DATI = {
     }
   ],
   "stato": {
-    "Ministero della Salute": 4,
-    "Istituto Superiore di Sanità": 9,
+    "Ministero della Salute": 5,
+    "Istituto Superiore di Sanità": 8,
     "ISS EpiCentro": 7,
     "ECDC (in inglese)": 2,
     "ANSA Salute": 13
