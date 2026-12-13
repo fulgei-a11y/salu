@@ -1,6 +1,6 @@
 /* Notizie del giorno, generate automaticamente dagli script. */
 window.QO_DATI = {
-  "aggiornato": "2026-12-13T05:56:19.886Z",
+  "aggiornato": "2026-12-13T19:53:53.490Z",
   "notizie": [
     {
       "titolo": "RespiVirNet: lieve crescita per le infezioni respiratorie acute, sfiorati i 4 milioni di casi dall'inizio della sorveglianza",
@@ -29,27 +29,13 @@ window.QO_DATI = {
       "data": "2026-12-10T08:00:00.000Z",
       "fonte": "Ministero della Salute",
       "tipo": "ufficiale"
-    },
-    {
-      "titolo": "Varietà alimentare, vicinanza e vita attiva per restare in salute durante le Feste",
-      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/11/varieta-alimentare-vicinanza-e-vita-attiva-per-restare-in-salute-durante-le-feste_64f95390-64b7-4fe2-8439-1ea919656cdf.html",
-      "data": "2026-12-11T17:25:49.000Z",
-      "fonte": "ANSA Salute",
-      "tipo": "stampa"
-    },
-    {
-      "titolo": "Tumori ginecologici, 18.400 nuovi casi anno. Nasce Osservatorio pazienti",
-      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/11/tumori-ginecologici-18.400-nuovi-casi-anno.-nasce-osservatorio-pazienti_3ccb4572-260a-4303-86dd-6e67e2deb775.html",
-      "data": "2026-12-11T17:12:42.000Z",
-      "fonte": "ANSA Salute",
-      "tipo": "stampa"
     }
   ],
   "stato": {
-    "Ministero della Salute": 5,
-    "Istituto Superiore di Sanità": 8,
+    "Ministero della Salute": 3,
+    "Istituto Superiore di Sanità": 9,
     "ISS EpiCentro": 8,
     "ECDC (in inglese)": 2,
-    "ANSA Salute": 6
+    "ANSA Salute": 0
   }
 };
