@@ -1,14 +1,7 @@
 /* Notizie del giorno, generate automaticamente dagli script. */
 window.QO_DATI = {
-  "aggiornato": "2026-12-14T05:38:17.966Z",
+  "aggiornato": "2026-12-14T22:31:03.956Z",
   "notizie": [
-    {
-      "titolo": "RespiVirNet: lieve crescita per le infezioni respiratorie acute, sfiorati i 4 milioni di casi dall'inizio della sorveglianza",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5SYnMtU1VJaHlKYVE1c3A4OWdmbHEyNjB0YXJ1NW5sd3VTLTBpMEc3UzdhYTFkTXpfek1uMWtBR1VSRU9SSjJmYkV3?oc=5",
-      "data": "2026-12-11T09:26:31.000Z",
-      "fonte": "Istituto Superiore di Sanità",
-      "tipo": "ufficiale"
-    },
     {
       "titolo": "In Italia fino a 53mila persone con Demenza a Esordio Precoce, al via i lavori per le prime buone pratiche Clinico-Assistenziali Organizzative",
       "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQVzJOWkR4dE5KWWtwUDBVVnhRNFQ2OWppOS1lNUdRZ2hGMVRlMFNlZTREQTFHNXlIM25OQUhFTHV0R3pnLXlTcG02cmc2Q3FxdDAwZWQ1aFVSbnFfU3gwb216c1l4MnF6NUhMWEdMblljdmxBVUhVd3UwRjhYcy1CYThGMENXOXF1U05YcUJmYzE3TWFCQWdkWjIzb1RaYUJ5UkNDR2hiUHE4NFlCV29mLTBha19WRlpTczA2MUVvVnpjQXEyLWJlMm90ZnZhMV9ySURkVUFBUnlHWW45aEhuMDc5bFg4akV4Zjg4MEZjS0RTYlla?oc=5",
@@ -29,13 +22,34 @@ window.QO_DATI = {
       "data": "2026-12-10T08:00:00.000Z",
       "fonte": "Ministero della Salute",
       "tipo": "ufficiale"
+    },
+    {
+      "titolo": "Parere CNSA - Sicurezza degli Alimenti per Soggetti Disfagici: sicurezza reologica, nutrizionale e tecnologica - Anna 2026",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNX1Z4Z0pQNC1zUzZJYlZrS1hZc0VKMC10cU9sYUx4YWlCbTFUU2ZVZDZRNTZFWWhZdWpQbWktdGpvWnZwbUNDUGd2UDRpdTRRdnZuMzZfYWFNNXJkd3ZNTy10blhabEpFWV9Ua3hjcVNadUZSdHQ2YkxfSmt2M0R1dklRcXhodkkxUzNMQzZJNXVWNWNxM0xSTW5VbVNQVVR3R2F5bjBZM2MyQTU4QVdmaXNicF9HT0xvOWRzZVdqSDY?oc=5",
+      "data": "2026-12-03T17:42:31.000Z",
+      "fonte": "Ministero della Salute",
+      "tipo": "ufficiale"
+    },
+    {
+      "titolo": "Il picco dell'influenza a metà gennaio, medici 'vaccinarsi anche per Covid'",
+      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/14/ansapicco-influenza-a-meta-gennaio-medici-vaccinarsi-anche-per-covid_858c43f2-a73d-47d3-a8f6-4eb6fa82f170.html",
+      "data": "2026-12-14T16:54:34.000Z",
+      "fonte": "ANSA Salute",
+      "tipo": "stampa"
+    },
+    {
+      "titolo": "Tumore del colon-retto, in Italia oltre 6mila casi l'anno tra gli under 50",
+      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/14/tumore-del-colon-retto-in-italia-oltre-6mila-casi-lanno-tra_0ce1d5f8-32cd-459e-9409-24bb318fa97b.html",
+      "data": "2026-12-14T14:20:11.000Z",
+      "fonte": "ANSA Salute",
+      "tipo": "stampa"
     }
   ],
   "stato": {
-    "Ministero della Salute": 3,
-    "Istituto Superiore di Sanità": 8,
-    "ISS EpiCentro": 9,
+    "Ministero della Salute": 2,
+    "Istituto Superiore di Sanità": 5,
+    "ISS EpiCentro": 10,
     "ECDC (in inglese)": 2,
-    "ANSA Salute": 0
+    "ANSA Salute": 7
   }
 };
