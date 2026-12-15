@@ -1,19 +1,19 @@
 /* Notizie del giorno, generate automaticamente dagli script. */
 window.QO_DATI = {
-  "aggiornato": "2026-12-14T22:31:03.956Z",
+  "aggiornato": "2026-12-15T11:58:38.550Z",
   "notizie": [
     {
-      "titolo": "In Italia fino a 53mila persone con Demenza a Esordio Precoce, al via i lavori per le prime buone pratiche Clinico-Assistenziali Organizzative",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQVzJOWkR4dE5KWWtwUDBVVnhRNFQ2OWppOS1lNUdRZ2hGMVRlMFNlZTREQTFHNXlIM25OQUhFTHV0R3pnLXlTcG02cmc2Q3FxdDAwZWQ1aFVSbnFfU3gwb216c1l4MnF6NUhMWEdMblljdmxBVUhVd3UwRjhYcy1CYThGMENXOXF1U05YcUJmYzE3TWFCQWdkWjIzb1RaYUJ5UkNDR2hiUHE4NFlCV29mLTBha19WRlpTczA2MUVvVnpjQXEyLWJlMm90ZnZhMV9ySURkVUFBUnlHWW45aEhuMDc5bFg4akV4Zjg4MEZjS0RTYlla?oc=5",
-      "data": "2026-12-10T13:20:06.000Z",
-      "fonte": "Istituto Superiore di Sanità",
+      "titolo": "Multi-agency report emphasises need for sustained action on antimicrobial use to tackle resistance",
+      "url": "https://www.ecdc.europa.eu/en/news-events/multi-agency-report-emphasises-need-sustained-action-antimicrobial-use-tackle",
+      "data": "2026-12-15T09:59:35.000Z",
+      "fonte": "ECDC (in inglese)",
       "tipo": "ufficiale"
     },
     {
-      "titolo": "Salmonella in eggs remains a leading cause of foodborne outbreaks in the EU",
-      "url": "https://www.ecdc.europa.eu/en/news-events/salmonella-eggs-remains-leading-cause-foodborne-outbreaks-eu",
-      "data": "2026-12-10T09:58:32.000Z",
-      "fonte": "ECDC (in inglese)",
+      "titolo": "Sicurezza alimentare: istituito il Network nazionale di comunicazione del rischio",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNYkdoYlBhQVZPOUp5eEpzR2czaDNUMmRIY3FvX1RTNFJZUzZ4UzNhd0haM0F5cmdBYXlpTWR5NklZc3R5YWM3T2VfTnd0SW1lNm9ndVBGMWhRdnJ2TTlyVkhrQVgyU3ZEVWc2SnBHSWFLSmhWM1ppTmdPMS1TYVdEYUI5UXNUcW8zcHBVSW9tblZBQjlpNENoRkdldWMxV0NEd2tRVDlUcDRzOWo5Q3Ffb2JrM2VlSDNCLWplaHg0amdPSEhTaUE?oc=5",
+      "data": "2026-12-15T01:50:35.000Z",
+      "fonte": "Ministero della Salute",
       "tipo": "ufficiale"
     },
     {
@@ -24,32 +24,32 @@ window.QO_DATI = {
       "tipo": "ufficiale"
     },
     {
-      "titolo": "Parere CNSA - Sicurezza degli Alimenti per Soggetti Disfagici: sicurezza reologica, nutrizionale e tecnologica - Anna 2026",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNX1Z4Z0pQNC1zUzZJYlZrS1hZc0VKMC10cU9sYUx4YWlCbTFUU2ZVZDZRNTZFWWhZdWpQbWktdGpvWnZwbUNDUGd2UDRpdTRRdnZuMzZfYWFNNXJkd3ZNTy10blhabEpFWV9Ua3hjcVNadUZSdHQ2YkxfSmt2M0R1dklRcXhodkkxUzNMQzZJNXVWNWNxM0xSTW5VbVNQVVR3R2F5bjBZM2MyQTU4QVdmaXNicF9HT0xvOWRzZVdqSDY?oc=5",
-      "data": "2026-12-03T17:42:31.000Z",
-      "fonte": "Ministero della Salute",
+      "titolo": "Progetto Cuore: al via il piano nazionale di formazione",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9BUkJzREU3dzU3NHVhdl9Db2NTR3duMFF5WjlXRGQ5c25tQ2RERURlbkxjNENPWUt5SU42WHBWcGM2QkFhUWZqdngySUhRODlNdFNkYl9ubERCUjVidFpjR1JjTlJRUQ?oc=5",
+      "data": "2026-12-03T08:00:00.000Z",
+      "fonte": "ISS EpiCentro",
       "tipo": "ufficiale"
     },
     {
-      "titolo": "Il picco dell'influenza a metà gennaio, medici 'vaccinarsi anche per Covid'",
-      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/14/ansapicco-influenza-a-meta-gennaio-medici-vaccinarsi-anche-per-covid_858c43f2-a73d-47d3-a8f6-4eb6fa82f170.html",
-      "data": "2026-12-14T16:54:34.000Z",
+      "titolo": "Vaccini, includendo i fragili consumi inferiori del 40% rispetto al fabbisogno",
+      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_vaccini/2026/12/15/vaccini-includendo-i-fragili-consumi-inferiori-del-40-rispetto-al-fabbisogno_748cdaaa-c971-4d3e-a504-37d605b95545.html",
+      "data": "2026-12-15T10:31:55.000Z",
       "fonte": "ANSA Salute",
       "tipo": "stampa"
     },
     {
-      "titolo": "Tumore del colon-retto, in Italia oltre 6mila casi l'anno tra gli under 50",
-      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/14/tumore-del-colon-retto-in-italia-oltre-6mila-casi-lanno-tra_0ce1d5f8-32cd-459e-9409-24bb318fa97b.html",
-      "data": "2026-12-14T14:20:11.000Z",
+      "titolo": "Al Meyer impiantato sistema acustico su ragazzo sordo interamente sotto la pelle",
+      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/ospedali_italiani/2026/12/15/al-meyer-impiantato-sistema-acustico-su-ragazzo-sordo-interamente-sotto-la-pelle_f48daee2-b2a9-43fe-bd8b-2f0f675afc48.html",
+      "data": "2026-12-15T09:22:22.000Z",
       "fonte": "ANSA Salute",
       "tipo": "stampa"
     }
   ],
   "stato": {
-    "Ministero della Salute": 2,
-    "Istituto Superiore di Sanità": 5,
+    "Ministero della Salute": 3,
+    "Istituto Superiore di Sanità": 2,
     "ISS EpiCentro": 10,
-    "ECDC (in inglese)": 2,
-    "ANSA Salute": 7
+    "ECDC (in inglese)": 3,
+    "ANSA Salute": 10
   }
 };
