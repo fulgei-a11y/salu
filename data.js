@@ -1,6 +1,6 @@
 /* Notizie del giorno, generate automaticamente dagli script. */
 window.QO_DATI = {
-  "aggiornato": "2026-12-15T11:58:38.550Z",
+  "aggiornato": "2026-12-16T01:07:21.997Z",
   "notizie": [
     {
       "titolo": "Multi-agency report emphasises need for sustained action on antimicrobial use to tackle resistance",
@@ -31,25 +31,25 @@ window.QO_DATI = {
       "tipo": "ufficiale"
     },
     {
+      "titolo": "Fda Usa approva primo esame del sangue che individua diversi tipi di tumore",
+      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/15/fda-usa-approva-primo-esame-del-sangue-che-individua-diversi_d77a81d2-a015-4d4f-9805-36aabb38b09b.html",
+      "data": "2026-12-15T18:42:47.000Z",
+      "fonte": "ANSA Salute",
+      "tipo": "stampa"
+    },
+    {
       "titolo": "Vaccini, includendo i fragili consumi inferiori del 40% rispetto al fabbisogno",
       "url": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_vaccini/2026/12/15/vaccini-includendo-i-fragili-consumi-inferiori-del-40-rispetto-al-fabbisogno_748cdaaa-c971-4d3e-a504-37d605b95545.html",
       "data": "2026-12-15T10:31:55.000Z",
       "fonte": "ANSA Salute",
       "tipo": "stampa"
-    },
-    {
-      "titolo": "Al Meyer impiantato sistema acustico su ragazzo sordo interamente sotto la pelle",
-      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/ospedali_italiani/2026/12/15/al-meyer-impiantato-sistema-acustico-su-ragazzo-sordo-interamente-sotto-la-pelle_f48daee2-b2a9-43fe-bd8b-2f0f675afc48.html",
-      "data": "2026-12-15T09:22:22.000Z",
-      "fonte": "ANSA Salute",
-      "tipo": "stampa"
     }
   ],
   "stato": {
-    "Ministero della Salute": 3,
+    "Ministero della Salute": 2,
     "Istituto Superiore di Sanità": 2,
     "ISS EpiCentro": 10,
     "ECDC (in inglese)": 3,
-    "ANSA Salute": 10
+    "ANSA Salute": 11
   }
 };
