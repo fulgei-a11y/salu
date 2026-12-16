@@ -1,6 +1,6 @@
 /* Notizie del giorno, generate automaticamente dagli script. */
 window.QO_DATI = {
-  "aggiornato": "2026-12-16T15:56:58.719Z",
+  "aggiornato": "2026-12-16T22:36:39.129Z",
   "notizie": [
     {
       "titolo": "Multi-agency report emphasises need for sustained action on antimicrobial use to tackle resistance",
@@ -31,16 +31,16 @@ window.QO_DATI = {
       "tipo": "ufficiale"
     },
     {
-      "titolo": "Di Maio (Aiom), 'criticità per adesione screening tumori e mobilità dal Sud'",
-      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/16/di-maio-aiom-criticita-per-adesione-screening-tumori-e-mobilita-dal-sud_9b15dacb-d312-459d-ae51-ea43a330c582.html",
-      "data": "2026-12-16T15:55:50.000Z",
+      "titolo": "Tumori, migliora la sopravvivenza. Aumentano melanomi e cancro pancreas",
+      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/16/tumori-migliora-la-sopravvivenza-con-71-donne-e-67-uomini-vivi-dopo-5-anni_3272e786-7ece-4356-97b9-27b9ab3a18ef.html",
+      "data": "2026-12-16T16:53:19.000Z",
       "fonte": "ANSA Salute",
       "tipo": "stampa"
     },
     {
-      "titolo": "Tumori, migliora la sopravvivenza. Aumentano melanomi e cancro pancreas",
-      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/16/tumori-migliora-la-sopravvivenza-con-71-donne-e-67-uomini-vivi-dopo-5-anni_3272e786-7ece-4356-97b9-27b9ab3a18ef.html",
-      "data": "2026-12-16T15:50:06.000Z",
+      "titolo": "L'attività fisica rallenta Alzheimer e osteoporosi",
+      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/stili_di_vita/2026/12/16/lattivita-fisica-rallenta-alzheimer-e-osteoporosi_32d7b25f-afe4-4351-b031-eec6192256e3.html",
+      "data": "2026-12-16T16:47:38.000Z",
       "fonte": "ANSA Salute",
       "tipo": "stampa"
     }
