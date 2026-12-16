@@ -1,6 +1,6 @@
 /* Notizie del giorno, generate automaticamente dagli script. */
 window.QO_DATI = {
-  "aggiornato": "2026-12-16T07:22:21.579Z",
+  "aggiornato": "2026-12-16T15:56:58.719Z",
   "notizie": [
     {
       "titolo": "Multi-agency report emphasises need for sustained action on antimicrobial use to tackle resistance",
@@ -11,9 +11,16 @@ window.QO_DATI = {
     },
     {
       "titolo": "Sicurezza alimentare: istituito il Network nazionale di comunicazione del rischio",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNYkdoYlBhQVZPOUp5eEpzR2czaDNUMmRIY3FvX1RTNFJZUzZ4UzNhd0haM0F5cmdBYXlpTWR5NklZc3R5YWM3T2VfTnd0SW1lNm9ndVBGMWhRdnJ2TTlyVkhrQVgyU3ZEVWc2SnBHSWFLSmhWM1ppTmdPMS1TYVdEYUI5UXNUcW8zcHBVSW9tblZBQjlpNENoRkdldWMxV0NEd2tRVDlUcDRzOWo5Q3Ffb2JrM2VlSDNCLWplaHg0amdPSEhTaUE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdlhKUEdsbFQzSDZPQl9PTl9KU19WQV9uX0dnYy1Rb2NPaXBaVk5SMnN3c3NlbXU1YjlYUXZGeHNON2pHOXlwOWY2Z1RVSzNkSXBzaVdDOWduT2lRMFZtcUxFbS1CR0EzY0p1SWJES0JqeDJ0OXpjU0s5UTFpR3RWcnZQNkFyeUhBTnlGUXZoblRwSzhPaEpiVlR2LTI3LW1wbUZtLWF2NVFyM0ZyLThnQjFSczZRRG5KZFVibWJrcTQ5aXNp?oc=5",
       "data": "2026-12-15T01:50:35.000Z",
       "fonte": "Ministero della Salute",
+      "tipo": "ufficiale"
+    },
+    {
+      "titolo": "In Italia fino a 53mila persone con Demenza a Esordio Precoce, al via i lavori per le prime buone pratiche Clinico-Assistenziali Organizzative",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQVzJOWkR4dE5KWWtwUDBVVnhRNFQ2OWppOS1lNUdRZ2hGMVRlMFNlZTREQTFHNXlIM25OQUhFTHV0R3pnLXlTcG02cmc2Q3FxdDAwZWQ1aFVSbnFfU3gwb216c1l4MnF6NUhMWEdMblljdmxBVUhVd3UwRjhYcy1CYThGMENXOXF1U05YcUJmYzE3TWFCQWdkWjIzb1RaYUJ5UkNDR2hiUHE4NFlCV29mLTBha19WRlpTczA2MUVvVnpjQXEyLWJlMm90ZnZhMV9ySURkVUFBUnlHWW45aEhuMDc5bFg4akV4Zjg4MEZjS0RTYlla?oc=5",
+      "data": "2026-12-10T13:20:06.000Z",
+      "fonte": "Istituto Superiore di Sanità",
       "tipo": "ufficiale"
     },
     {
@@ -24,32 +31,25 @@ window.QO_DATI = {
       "tipo": "ufficiale"
     },
     {
-      "titolo": "Progetto Cuore: al via il piano nazionale di formazione",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9BUkJzREU3dzU3NHVhdl9Db2NTR3duMFF5WjlXRGQ5c25tQ2RERURlbkxjNENPWUt5SU42WHBWcGM2QkFhUWZqdngySUhRODlNdFNkYl9ubERCUjVidFpjR1JjTlJRUQ?oc=5",
-      "data": "2026-12-03T08:00:00.000Z",
-      "fonte": "ISS EpiCentro",
-      "tipo": "ufficiale"
-    },
-    {
-      "titolo": "Fda Usa approva primo esame del sangue che individua diversi tipi di tumore",
-      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/15/fda-usa-approva-primo-esame-del-sangue-che-individua-diversi_d77a81d2-a015-4d4f-9805-36aabb38b09b.html",
-      "data": "2026-12-15T18:42:47.000Z",
+      "titolo": "Di Maio (Aiom), 'criticità per adesione screening tumori e mobilità dal Sud'",
+      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/16/di-maio-aiom-criticita-per-adesione-screening-tumori-e-mobilita-dal-sud_9b15dacb-d312-459d-ae51-ea43a330c582.html",
+      "data": "2026-12-16T15:55:50.000Z",
       "fonte": "ANSA Salute",
       "tipo": "stampa"
     },
     {
-      "titolo": "Vaccini, includendo i fragili consumi inferiori del 40% rispetto al fabbisogno",
-      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_vaccini/2026/12/15/vaccini-includendo-i-fragili-consumi-inferiori-del-40-rispetto-al-fabbisogno_748cdaaa-c971-4d3e-a504-37d605b95545.html",
-      "data": "2026-12-15T10:31:55.000Z",
+      "titolo": "Tumori, migliora la sopravvivenza. Aumentano melanomi e cancro pancreas",
+      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/16/tumori-migliora-la-sopravvivenza-con-71-donne-e-67-uomini-vivi-dopo-5-anni_3272e786-7ece-4356-97b9-27b9ab3a18ef.html",
+      "data": "2026-12-16T15:50:06.000Z",
       "fonte": "ANSA Salute",
       "tipo": "stampa"
     }
   ],
   "stato": {
-    "Ministero della Salute": 2,
-    "Istituto Superiore di Sanità": 2,
+    "Ministero della Salute": 3,
+    "Istituto Superiore di Sanità": 3,
     "ISS EpiCentro": 10,
     "ECDC (in inglese)": 3,
-    "ANSA Salute": 11
+    "ANSA Salute": 13
   }
 };
