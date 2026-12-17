@@ -1,6 +1,6 @@
 /* Notizie del giorno, generate automaticamente dagli script. */
 window.QO_DATI = {
-  "aggiornato": "2026-12-16T22:36:39.129Z",
+  "aggiornato": "2026-12-17T11:38:58.686Z",
   "notizie": [
     {
       "titolo": "Multi-agency report emphasises need for sustained action on antimicrobial use to tackle resistance",
@@ -17,13 +17,6 @@ window.QO_DATI = {
       "tipo": "ufficiale"
     },
     {
-      "titolo": "In Italia fino a 53mila persone con Demenza a Esordio Precoce, al via i lavori per le prime buone pratiche Clinico-Assistenziali Organizzative",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQVzJOWkR4dE5KWWtwUDBVVnhRNFQ2OWppOS1lNUdRZ2hGMVRlMFNlZTREQTFHNXlIM25OQUhFTHV0R3pnLXlTcG02cmc2Q3FxdDAwZWQ1aFVSbnFfU3gwb216c1l4MnF6NUhMWEdMblljdmxBVUhVd3UwRjhYcy1CYThGMENXOXF1U05YcUJmYzE3TWFCQWdkWjIzb1RaYUJ5UkNDR2hiUHE4NFlCV29mLTBha19WRlpTczA2MUVvVnpjQXEyLWJlMm90ZnZhMV9ySURkVUFBUnlHWW45aEhuMDc5bFg4akV4Zjg4MEZjS0RTYlla?oc=5",
-      "data": "2026-12-10T13:20:06.000Z",
-      "fonte": "Istituto Superiore di Sanità",
-      "tipo": "ufficiale"
-    },
-    {
       "titolo": "Ccontrolli in tutta Italia sulla vendita di prodotti del tabacco, a base di nicotina e nuovi prodotti da inalazione mediante sigarette elettroniche e…",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUThDeDBmZWtPUW03SDdGMnE0UmVFUnRYdHlJOGVFSDhqYzRiODR4dlFMRDZYeWJvYTIxNVBJUU13ZzRsd1FJcjUySl9SRGx6ejIycWFIQWZ5SHU0MWV0T01OSllhX1l6U3doSEJJdjZWRHc4dFNiRUVtdWd0Zk1HOTdyQlBoMVM2WTJVZi1WcnlRUFpSNDh5UEhpV1Rmc0lFVTF2WjUzdk9nSk9XRUZQWU50cWF0VGpUcFdxTE5JLTVpeWh6dzJQelN1VQ?oc=5",
       "data": "2026-12-10T08:00:00.000Z",
@@ -31,24 +24,31 @@ window.QO_DATI = {
       "tipo": "ufficiale"
     },
     {
-      "titolo": "Tumori, migliora la sopravvivenza. Aumentano melanomi e cancro pancreas",
-      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/16/tumori-migliora-la-sopravvivenza-con-71-donne-e-67-uomini-vivi-dopo-5-anni_3272e786-7ece-4356-97b9-27b9ab3a18ef.html",
-      "data": "2026-12-16T16:53:19.000Z",
+      "titolo": "Progetto Cuore: al via il piano nazionale di formazione",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9BUkJzREU3dzU3NHVhdl9Db2NTR3duMFF5WjlXRGQ5c25tQ2RERURlbkxjNENPWUt5SU42WHBWcGM2QkFhUWZqdngySUhRODlNdFNkYl9ubERCUjVidFpjR1JjTlJRUQ?oc=5",
+      "data": "2026-12-03T08:00:00.000Z",
+      "fonte": "ISS EpiCentro",
+      "tipo": "ufficiale"
+    },
+    {
+      "titolo": "Tumore del seno, Aifa approva farmaco per vampate di calore indotte dalle terapie",
+      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/17/tumore-del-seno-aifa-approva-farmaco-per-vampate-di-calore-indotte_c63c83a2-3833-47d8-8be5-520f7bd9f73d.html",
+      "data": "2026-12-17T11:35:45.000Z",
       "fonte": "ANSA Salute",
       "tipo": "stampa"
     },
     {
-      "titolo": "L'attività fisica rallenta Alzheimer e osteoporosi",
-      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/stili_di_vita/2026/12/16/lattivita-fisica-rallenta-alzheimer-e-osteoporosi_32d7b25f-afe4-4351-b031-eec6192256e3.html",
-      "data": "2026-12-16T16:47:38.000Z",
+      "titolo": "Diabete, un ANSA Incontra su come le cure innovative migliorano la vita dei pazienti",
+      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/17/diabete-un-ansa-incontra-su-come-le-cure-innovative-migliorano-la-vita-dei-pazienti_23a84562-b4f4-4361-8163-e1f0de42a69f.html",
+      "data": "2026-12-17T10:46:20.000Z",
       "fonte": "ANSA Salute",
       "tipo": "stampa"
     }
   ],
   "stato": {
     "Ministero della Salute": 3,
-    "Istituto Superiore di Sanità": 3,
-    "ISS EpiCentro": 10,
+    "Istituto Superiore di Sanità": 0,
+    "ISS EpiCentro": 2,
     "ECDC (in inglese)": 3,
     "ANSA Salute": 13
   }
