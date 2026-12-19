@@ -1,6 +1,6 @@
 /* Notizie del giorno, generate automaticamente dagli script. */
 window.QO_DATI = {
-  "aggiornato": "2026-12-18T19:43:20.403Z",
+  "aggiornato": "2026-12-19T10:44:24.750Z",
   "notizie": [
     {
       "titolo": "Multi-agency report emphasises need for sustained action on antimicrobial use to tackle resistance",
