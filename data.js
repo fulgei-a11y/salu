@@ -1,6 +1,6 @@
 /* Notizie del giorno, generate automaticamente dagli script. */
 window.QO_DATI = {
-  "aggiornato": "2026-12-19T10:44:24.750Z",
+  "aggiornato": "2026-12-19T19:04:39.936Z",
   "notizie": [
     {
       "titolo": "Multi-agency report emphasises need for sustained action on antimicrobial use to tackle resistance",
@@ -50,6 +50,6 @@ window.QO_DATI = {
     "Istituto Superiore di Sanità": 1,
     "ISS EpiCentro": 2,
     "ECDC (in inglese)": 3,
-    "ANSA Salute": 14
+    "ANSA Salute": 7
   }
 };
