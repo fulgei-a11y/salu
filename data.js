@@ -1,6 +1,6 @@
 /* Notizie del giorno, generate automaticamente dagli script. */
 window.QO_DATI = {
-  "aggiornato": "2026-12-19T19:04:39.936Z",
+  "aggiornato": "2026-12-20T10:47:08.533Z",
   "notizie": [
     {
       "titolo": "Multi-agency report emphasises need for sustained action on antimicrobial use to tackle resistance",
@@ -31,22 +31,22 @@ window.QO_DATI = {
       "tipo": "ufficiale"
     },
     {
+      "titolo": "Influenza, infettivologo 'circola insieme a variante canadese del Covid'",
+      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/20/influenza-infettivologo-circola-insieme-a-variante-canadese-del-covid_c4fb343a-68ed-4087-80e7-aec060bb8241.html",
+      "data": "2026-12-20T10:38:36.000Z",
+      "fonte": "ANSA Salute",
+      "tipo": "stampa"
+    },
+    {
       "titolo": "Alzheimer, diagnosi più affidabile grazie a nuovo test del sangue",
       "url": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/18/alzheimer-diagnosi-piu-affidabile-grazie-a-nuovo-test-del-sangue_ff96521e-e333-42e8-9f41-e0fbb4c3faf7.html",
       "data": "2026-12-18T15:33:17.000Z",
       "fonte": "ANSA Salute",
       "tipo": "stampa"
-    },
-    {
-      "titolo": "Sale la curva dell'influenza, Iss 'dati in linea con quelli del 2025'",
-      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/18/sale-la-curva-dellinfluenza-iss-dati-in-linea-con-quelli-del-2025_82bf835e-96b2-414c-9298-91ac1769f222.html",
-      "data": "2026-12-18T15:14:07.000Z",
-      "fonte": "ANSA Salute",
-      "tipo": "stampa"
     }
   ],
   "stato": {
-    "Ministero della Salute": 3,
+    "Ministero della Salute": 4,
     "Istituto Superiore di Sanità": 1,
     "ISS EpiCentro": 2,
     "ECDC (in inglese)": 3,
