@@ -1,6 +1,6 @@
 /* Notizie del giorno, generate automaticamente dagli script. */
 window.QO_DATI = {
-  "aggiornato": "2026-12-21T12:55:53.475Z",
+  "aggiornato": "2026-12-21T22:33:47.659Z",
   "notizie": [
     {
       "titolo": "Multi-agency report emphasises need for sustained action on antimicrobial use to tackle resistance",
@@ -31,16 +31,16 @@ window.QO_DATI = {
       "tipo": "ufficiale"
     },
     {
-      "titolo": "Policlinico Gemelli, il nuovo centro Cuore intitolato a Papa Francesco",
-      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/21/policlinico-gemelli-il-nuovo-centro-cuore-intitolato-a-papa-francesco_12c8feec-b3e4-4762-8f7a-9d3756c40230.html",
-      "data": "2026-12-21T12:02:24.000Z",
+      "titolo": "Aiom, 'tumore pancreas, nessun vincolo al test molecolare per l'avvio al farmaco daraxonrasib'",
+      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/21/aiom-tumore-pancreas-nessun-vincolo-a-test-per-avvio-farmaco-daraxonrasib_d2b0d3e4-584a-4821-8d2e-da8c7ce154fe.html",
+      "data": "2026-12-21T16:41:16.000Z",
       "fonte": "ANSA Salute",
       "tipo": "stampa"
     },
     {
-      "titolo": "Oncologi, test genomici per cancro al seno sono nei Lea ma ora garantire accesso equo",
-      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/21/oncologi-test-genomici-per-cancro-al-seno-sono-nei-lea-ma-ora_e65b998c-9dc5-4782-b598-4a3aa7501c4f.html",
-      "data": "2026-12-21T11:56:25.000Z",
+      "titolo": "Tumore pancreas, così nasce dolore quando cellule cancerose invadono nervi",
+      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/21/tumore-pancreas-cosi-nasce-dolore-quando-cellule-cancerose-invadono-nervi_d18d496c-2035-4843-be0c-74854aad8bed.html",
+      "data": "2026-12-21T16:21:23.000Z",
       "fonte": "ANSA Salute",
       "tipo": "stampa"
     }
@@ -50,6 +50,6 @@ window.QO_DATI = {
     "Istituto Superiore di Sanità": 0,
     "ISS EpiCentro": 3,
     "ECDC (in inglese)": 3,
-    "ANSA Salute": 4
+    "ANSA Salute": 11
   }
 };
