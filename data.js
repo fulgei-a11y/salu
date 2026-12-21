@@ -1,6 +1,6 @@
 /* Notizie del giorno, generate automaticamente dagli script. */
 window.QO_DATI = {
-  "aggiornato": "2026-12-20T19:16:10.741Z",
+  "aggiornato": "2026-12-21T12:55:53.475Z",
   "notizie": [
     {
       "titolo": "Multi-agency report emphasises need for sustained action on antimicrobial use to tackle resistance",
@@ -24,25 +24,32 @@ window.QO_DATI = {
       "tipo": "ufficiale"
     },
     {
-      "titolo": "In Italia fino a 53mila persone con Demenza a Esordio Precoce, al via i lavori per le prime buone pratiche Clinico-Assistenziali Organizzative",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQVzJOWkR4dE5KWWtwUDBVVnhRNFQ2OWppOS1lNUdRZ2hGMVRlMFNlZTREQTFHNXlIM25OQUhFTHV0R3pnLXlTcG02cmc2Q3FxdDAwZWQ1aFVSbnFfU3gwb216c1l4MnF6NUhMWEdMblljdmxBVUhVd3UwRjhYcy1CYThGMENXOXF1U05YcUJmYzE3TWFCQWdkWjIzb1RaYUJ5UkNDR2hiUHE4NFlCV29mLTBha19WRlpTczA2MUVvVnpjQXEyLWJlMm90ZnZhMV9ySURkVUFBUnlHWW45aEhuMDc5bFg4akV4Zjg4MEZjS0RTYlla?oc=5",
-      "data": "2026-12-10T13:20:06.000Z",
-      "fonte": "Istituto Superiore di Sanità",
+      "titolo": "Le collezioni di campioni biologici del Progetto CUORE: una risorsa nazionale e trentennale per la ricerca epidemiologica e la medicina preventiva",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1pMDdWZTg0VG1zQnBueFRZUEZZeVE5aEdWZWRCMHduc3Rqbmh3ck9fVDBCR2dkQVpFT1JQV3FmYi1jdmRndzhYWVgwdWt3bWl0cDlwWExyVG1oYkg4VmRrZ3RMQktKOVFyUXZjTWlVT0d2UzNNOTFtUHZqQndTQQ?oc=5",
+      "data": "2026-12-08T01:53:09.000Z",
+      "fonte": "ISS EpiCentro",
       "tipo": "ufficiale"
     },
     {
-      "titolo": "L'infettivologo: 'L'influenza circola insieme alla variante canadese del Covid'",
-      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/20/influenza-infettivologo-circola-insieme-a-variante-canadese-del-covid_c4fb343a-68ed-4087-80e7-aec060bb8241.html",
-      "data": "2026-12-20T11:29:23.000Z",
+      "titolo": "Policlinico Gemelli, il nuovo centro Cuore intitolato a Papa Francesco",
+      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/21/policlinico-gemelli-il-nuovo-centro-cuore-intitolato-a-papa-francesco_12c8feec-b3e4-4762-8f7a-9d3756c40230.html",
+      "data": "2026-12-21T12:02:24.000Z",
+      "fonte": "ANSA Salute",
+      "tipo": "stampa"
+    },
+    {
+      "titolo": "Oncologi, test genomici per cancro al seno sono nei Lea ma ora garantire accesso equo",
+      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/21/oncologi-test-genomici-per-cancro-al-seno-sono-nei-lea-ma-ora_e65b998c-9dc5-4782-b598-4a3aa7501c4f.html",
+      "data": "2026-12-21T11:56:25.000Z",
       "fonte": "ANSA Salute",
       "tipo": "stampa"
     }
   ],
   "stato": {
-    "Ministero della Salute": 6,
-    "Istituto Superiore di Sanità": 1,
-    "ISS EpiCentro": 2,
+    "Ministero della Salute": 7,
+    "Istituto Superiore di Sanità": 0,
+    "ISS EpiCentro": 3,
     "ECDC (in inglese)": 3,
-    "ANSA Salute": 1
+    "ANSA Salute": 4
   }
 };
