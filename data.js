@@ -1,10 +1,10 @@
 /* Notizie del giorno, generate automaticamente dagli script. */
 window.QO_DATI = {
-  "aggiornato": "2026-12-22T12:39:49.874Z",
+  "aggiornato": "2026-12-22T20:49:19.855Z",
   "notizie": [
     {
       "titolo": "Approccio One Health alla sorveglianza integrata della West Nile Disease in Regione Toscana negli anni 2022-2024",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1NcjJicUowaElWTlA5WDRqX19EcFVvelFXQ0JlQVl0djZZM0JSMWhvRkd0NVFGamtTUUk1V3RwdnVUNWRwVE56WmZzUjMxenBqWDhzX2doZzh4cW10MmtOQ3VySXY1SFdNZEN6V0NhZDFtZ3M?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5iNk5mN0M0LUxhTGpuMldTTkp1TUxWTHd3Sk9UQVI4MDVZNTVUWUt4aFRLbDRmd2pfZFpZX3pEVzJnNWRWUTBFVVFBQ1JXYkZmWERJV0wzTXcxS1o1RFRHTEZtMDkzVGUtbGd4ejBOXy15VVlOWG1EOFJn?oc=5",
       "data": "2026-12-22T09:26:36.000Z",
       "fonte": "ISS EpiCentro",
       "tipo": "ufficiale"
@@ -31,25 +31,25 @@ window.QO_DATI = {
       "tipo": "ufficiale"
     },
     {
+      "titolo": "Dall'attività fisica al sonno, servono da 10 a 22 ore al giorno per una vita sana",
+      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/22/dallattivita-fisica-al-sonno-servono-da-10-a-22-ore-al-giorno-per-una-vita-sana_e27801f9-82c3-4850-95f2-e449907ba081.html",
+      "data": "2026-12-22T15:19:00.000Z",
+      "fonte": "ANSA Salute",
+      "tipo": "stampa"
+    },
+    {
       "titolo": "Staffetta Roma-Padova per salvare le cellule dell'insulina dopo un tumore al pancreas",
       "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/22/staffetta-roma-padova-per-salvare-le-cellule-dellinsulina-dopo-un-tumore-al-pancreas_de63b6b5-291f-4ff6-9c36-8dcf83ec4855.html",
       "data": "2026-12-22T12:17:20.000Z",
       "fonte": "ANSA Salute",
       "tipo": "stampa"
-    },
-    {
-      "titolo": "Gli oncologi: 'Tumore al pancreas, nessun vincolo al test molecolare per il farmaco daraxonrasib'",
-      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/21/aiom-tumore-pancreas-nessun-vincolo-a-test-per-avvio-farmaco-daraxonrasib_d2b0d3e4-584a-4821-8d2e-da8c7ce154fe.html",
-      "data": "2026-12-22T10:44:49.000Z",
-      "fonte": "ANSA Salute",
-      "tipo": "stampa"
     }
   ],
   "stato": {
-    "Ministero della Salute": 10,
+    "Ministero della Salute": 9,
     "Istituto Superiore di Sanità": 0,
     "ISS EpiCentro": 4,
     "ECDC (in inglese)": 3,
-    "ANSA Salute": 11
+    "ANSA Salute": 12
   }
 };
