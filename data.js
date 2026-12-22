@@ -1,7 +1,14 @@
 /* Notizie del giorno, generate automaticamente dagli script. */
 window.QO_DATI = {
-  "aggiornato": "2026-12-21T22:33:47.659Z",
+  "aggiornato": "2026-12-22T12:39:49.874Z",
   "notizie": [
+    {
+      "titolo": "Approccio One Health alla sorveglianza integrata della West Nile Disease in Regione Toscana negli anni 2022-2024",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1NcjJicUowaElWTlA5WDRqX19EcFVvelFXQ0JlQVl0djZZM0JSMWhvRkd0NVFGamtTUUk1V3RwdnVUNWRwVE56WmZzUjMxenBqWDhzX2doZzh4cW10MmtOQ3VySXY1SFdNZEN6V0NhZDFtZ3M?oc=5",
+      "data": "2026-12-22T09:26:36.000Z",
+      "fonte": "ISS EpiCentro",
+      "tipo": "ufficiale"
+    },
     {
       "titolo": "Multi-agency report emphasises need for sustained action on antimicrobial use to tackle resistance",
       "url": "https://www.ecdc.europa.eu/en/news-events/multi-agency-report-emphasises-need-sustained-action-antimicrobial-use-tackle",
@@ -24,31 +31,24 @@ window.QO_DATI = {
       "tipo": "ufficiale"
     },
     {
-      "titolo": "Le collezioni di campioni biologici del Progetto CUORE: una risorsa nazionale e trentennale per la ricerca epidemiologica e la medicina preventiva",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1pMDdWZTg0VG1zQnBueFRZUEZZeVE5aEdWZWRCMHduc3Rqbmh3ck9fVDBCR2dkQVpFT1JQV3FmYi1jdmRndzhYWVgwdWt3bWl0cDlwWExyVG1oYkg4VmRrZ3RMQktKOVFyUXZjTWlVT0d2UzNNOTFtUHZqQndTQQ?oc=5",
-      "data": "2026-12-08T01:53:09.000Z",
-      "fonte": "ISS EpiCentro",
-      "tipo": "ufficiale"
-    },
-    {
-      "titolo": "Aiom, 'tumore pancreas, nessun vincolo al test molecolare per l'avvio al farmaco daraxonrasib'",
-      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/21/aiom-tumore-pancreas-nessun-vincolo-a-test-per-avvio-farmaco-daraxonrasib_d2b0d3e4-584a-4821-8d2e-da8c7ce154fe.html",
-      "data": "2026-12-21T16:41:16.000Z",
+      "titolo": "Staffetta Roma-Padova per salvare le cellule dell'insulina dopo un tumore al pancreas",
+      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/22/staffetta-roma-padova-per-salvare-le-cellule-dellinsulina-dopo-un-tumore-al-pancreas_de63b6b5-291f-4ff6-9c36-8dcf83ec4855.html",
+      "data": "2026-12-22T12:17:20.000Z",
       "fonte": "ANSA Salute",
       "tipo": "stampa"
     },
     {
-      "titolo": "Tumore pancreas, così nasce dolore quando cellule cancerose invadono nervi",
-      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/21/tumore-pancreas-cosi-nasce-dolore-quando-cellule-cancerose-invadono-nervi_d18d496c-2035-4843-be0c-74854aad8bed.html",
-      "data": "2026-12-21T16:21:23.000Z",
+      "titolo": "Gli oncologi: 'Tumore al pancreas, nessun vincolo al test molecolare per il farmaco daraxonrasib'",
+      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/21/aiom-tumore-pancreas-nessun-vincolo-a-test-per-avvio-farmaco-daraxonrasib_d2b0d3e4-584a-4821-8d2e-da8c7ce154fe.html",
+      "data": "2026-12-22T10:44:49.000Z",
       "fonte": "ANSA Salute",
       "tipo": "stampa"
     }
   ],
   "stato": {
-    "Ministero della Salute": 7,
+    "Ministero della Salute": 10,
     "Istituto Superiore di Sanità": 0,
-    "ISS EpiCentro": 3,
+    "ISS EpiCentro": 4,
     "ECDC (in inglese)": 3,
     "ANSA Salute": 11
   }
