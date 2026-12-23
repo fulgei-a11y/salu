@@ -1,12 +1,26 @@
 /* Notizie del giorno, generate automaticamente dagli script. */
 window.QO_DATI = {
-  "aggiornato": "2026-12-23T12:16:14.002Z",
+  "aggiornato": "2026-12-23T20:37:07.919Z",
   "notizie": [
     {
       "titolo": "Approccio One Health alla sorveglianza integrata della West Nile Disease in Regione Toscana negli anni 2022-2024",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5iNk5mN0M0LUxhTGpuMldTTkp1TUxWTHd3Sk9UQVI4MDVZNTVUWUt4aFRLbDRmd2pfZFpZX3pEVzJnNWRWUTBFVVFBQ1JXYkZmWERJV0wzTXcxS1o1RFRHTEZtMDkzVGUtbGd4ejBOXy15VVlOWG1EOFJn?oc=5",
-      "data": "2026-12-22T09:26:36.000Z",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1NcjJicUowaElWTlA5WDRqX19EcFVvelFXQ0JlQVl0djZZM0JSMWhvRkd0NVFGamtTUUk1V3RwdnVUNWRwVE56WmZzUjMxenBqWDhzX2doZzh4cW10MmtOQ3VySXY1SFdNZEN6V0NhZDFtZ3M?oc=5",
+      "data": "2026-12-22T14:11:30.000Z",
       "fonte": "ISS EpiCentro",
+      "tipo": "ufficiale"
+    },
+    {
+      "titolo": "Ogni anno 30mila segnalazioni di intossicazioni da prodotti chimici, nel 43% dei casi sotto i sei anni; le regole per ridurre i rischi in casa",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9vZ2Y0TTdQZjRFc1E3OUpBbmJWYkNuUXY0ckhSRl94alNYZ2FhTmJqRFBXVzNTT0ZEMnI1Z2lZS3NlY19qeG1JaWFR?oc=5",
+      "data": "2026-12-21T08:00:00.000Z",
+      "fonte": "Istituto Superiore di Sanità",
+      "tipo": "ufficiale"
+    },
+    {
+      "titolo": "Sorveglianza RespiVirNet: cresce leggermente l’incidenza delle infezioni respiratorie, 670mila nuovi casi nell'ultima settimana",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxObm5ubzlQQTNicC1PSElhZndWb3d5VVRVZWhIM3VSRHB2Y2ZZeFNjUTN3RThBblRMVmZEcFhqSTR5WWlvbTM5TFg1NGFkSXlSVzF6UGNocmJ4V3V3bVVpbDJiRVlFUE9BcTFUM2JLWndLbXUxQ1NzVVRkTlhheU5LTy1ZUE84d1ZlNTFNUEZQUk1PYTI1eFFMSmFZMGJYUmxMSUxaZEVzQlB2NDVKV3lSS01XUWp1SGI4anFsQThYUW04TnYyTUF0MGZodDg5Sy13MXB4dUtfUUdoOFNyVktjTA?oc=5",
+      "data": "2026-12-18T08:00:00.000Z",
+      "fonte": "Istituto Superiore di Sanità",
       "tipo": "ufficiale"
     },
     {
@@ -17,18 +31,11 @@ window.QO_DATI = {
       "tipo": "ufficiale"
     },
     {
-      "titolo": "Sicurezza alimentare: istituito il Network nazionale di comunicazione del rischio",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdlhKUEdsbFQzSDZPQl9PTl9KU19WQV9uX0dnYy1Rb2NPaXBaVk5SMnN3c3NlbXU1YjlYUXZGeHNON2pHOXlwOWY2Z1RVSzNkSXBzaVdDOWduT2lRMFZtcUxFbS1CR0EzY0p1SWJES0JqeDJ0OXpjU0s5UTFpR3RWcnZQNkFyeUhBTnlGUXZoblRwSzhPaEpiVlR2LTI3LW1wbUZtLWF2NVFyM0ZyLThnQjFSczZRRG5KZFVibWJrcTQ5aXNp?oc=5",
-      "data": "2026-12-15T01:50:35.000Z",
-      "fonte": "Ministero della Salute",
-      "tipo": "ufficiale"
-    },
-    {
-      "titolo": "vietato l’impiego delle monacoline da riso rosso fermentato negli alimenti, inclusi gli integratori alimentari",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSVFEb0RiazRfSmY5cHpoSkRBa2Myc0Q0dW13T0UxT25mTlNjQkJRM1JFMklSRFcyZ2lrR2k0XzdVMG0yb0N5c251V0xJWlJWYkxzS29YZnJEVXQ1eFFLendmS2NlZDJnRTlqdnFWazdhQXo2QjFvX19sLUFkd0hmSFdmVm9zRWtBZkVGWkdld25ENFNBN0pzeDdsNV8wbWliOHVIQ2ZXaHRhTUIzVU1NY1Y3NUdydVpzb0RVcEZueWE?oc=5",
-      "data": "2026-12-11T08:00:00.000Z",
-      "fonte": "Ministero della Salute",
-      "tipo": "ufficiale"
+      "titolo": "Associazioni oncologia, 'legge sui caregiver importante passo avanti'",
+      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/23/associazioni-oncologia-legge-sui-caregiver-importante-passo-avanti_8a5e2123-2e38-4c4c-a937-8999b1554b19.html",
+      "data": "2026-12-23T12:55:04.000Z",
+      "fonte": "ANSA Salute",
+      "tipo": "stampa"
     },
     {
       "titolo": "Dall'attività fisica al sonno, servono da 10 a 22 ore al giorno per una vita sana",
@@ -36,20 +43,13 @@ window.QO_DATI = {
       "data": "2026-12-22T15:19:00.000Z",
       "fonte": "ANSA Salute",
       "tipo": "stampa"
-    },
-    {
-      "titolo": "Staffetta Roma-Padova per salvare le cellule dell'insulina dopo un tumore al pancreas",
-      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/22/staffetta-roma-padova-per-salvare-le-cellule-dellinsulina-dopo-un-tumore-al-pancreas_de63b6b5-291f-4ff6-9c36-8dcf83ec4855.html",
-      "data": "2026-12-22T12:17:20.000Z",
-      "fonte": "ANSA Salute",
-      "tipo": "stampa"
     }
   ],
   "stato": {
-    "Ministero della Salute": 9,
-    "Istituto Superiore di Sanità": 0,
-    "ISS EpiCentro": "errore",
+    "Ministero della Salute": 7,
+    "Istituto Superiore di Sanità": 2,
+    "ISS EpiCentro": 3,
     "ECDC (in inglese)": 3,
-    "ANSA Salute": 8
+    "ANSA Salute": 3
   }
 };
