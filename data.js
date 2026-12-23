@@ -1,6 +1,6 @@
 /* Notizie del giorno, generate automaticamente dagli script. */
 window.QO_DATI = {
-  "aggiornato": "2026-12-22T20:49:19.855Z",
+  "aggiornato": "2026-12-23T12:16:14.002Z",
   "notizie": [
     {
       "titolo": "Approccio One Health alla sorveglianza integrata della West Nile Disease in Regione Toscana negli anni 2022-2024",
@@ -24,9 +24,9 @@ window.QO_DATI = {
       "tipo": "ufficiale"
     },
     {
-      "titolo": "Campagna di comunicazione sulla prevenzione",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNTJqM2lTazRDQW1VRHFRT3RMQjJ1Y0lXMmw2RUkwQ005UlUzVzJ6aVNsWGJNdUhVal9HcGlKNGo1U1UyZkhnWnNKWjFZUTFaN2w5ZFhVSmJ2MUJ4ZDFRazhyTGpDSHBUNzJ4dGVfdFVkVWZQRjNNbllJMWdRTEFsU0ZkbHJNZ2prR3YxcmNjRTFCbFctTWhmVEFILTk3Y3pHM25JY3Atbm5yLS1vN3ZReVlIMDg2Z0F6LWlkczhSNUJ1cjBKNlIxcg?oc=5",
-      "data": "2026-12-12T18:38:37.000Z",
+      "titolo": "vietato l’impiego delle monacoline da riso rosso fermentato negli alimenti, inclusi gli integratori alimentari",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSVFEb0RiazRfSmY5cHpoSkRBa2Myc0Q0dW13T0UxT25mTlNjQkJRM1JFMklSRFcyZ2lrR2k0XzdVMG0yb0N5c251V0xJWlJWYkxzS29YZnJEVXQ1eFFLendmS2NlZDJnRTlqdnFWazdhQXo2QjFvX19sLUFkd0hmSFdmVm9zRWtBZkVGWkdld25ENFNBN0pzeDdsNV8wbWliOHVIQ2ZXaHRhTUIzVU1NY1Y3NUdydVpzb0RVcEZueWE?oc=5",
+      "data": "2026-12-11T08:00:00.000Z",
       "fonte": "Ministero della Salute",
       "tipo": "ufficiale"
     },
@@ -48,8 +48,8 @@ window.QO_DATI = {
   "stato": {
     "Ministero della Salute": 9,
     "Istituto Superiore di Sanità": 0,
-    "ISS EpiCentro": 4,
+    "ISS EpiCentro": "errore",
     "ECDC (in inglese)": 3,
-    "ANSA Salute": 12
+    "ANSA Salute": 8
   }
 };
