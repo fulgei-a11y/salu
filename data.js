@@ -1,7 +1,14 @@
 /* Notizie del giorno, generate automaticamente dagli script. */
 window.QO_DATI = {
-  "aggiornato": "2026-12-23T20:37:07.919Z",
+  "aggiornato": "2026-12-24T12:24:20.058Z",
   "notizie": [
+    {
+      "titolo": "Integratori alimentari: nuove disposizioni sui derivati dell’idrossiantracene",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZklmYzFIWWV6Z0lIRHBFYTE3bkttSjBlUm1HMnN5bnpCbUE4UklKbG5IejE0NnBwc01ObzQtandILUd3S09QMHYxMk92U1lqUjY2d01JMVFSNXNCdGMwaU5QX3hGWVhNS05EVFVjYVpuc3gzMWtBSUo2djJxd1k1bU05ek9SNzNkenBjOGtpMC1LQlFZWnlxWkpjVzFJTS13UGhlRTViTThWbnhvd0J6eVhGNXhiNktEQi1IczZRTV9QV3l3b1RSVW5B?oc=5",
+      "data": "2026-12-23T20:38:35.000Z",
+      "fonte": "Ministero della Salute",
+      "tipo": "ufficiale"
+    },
     {
       "titolo": "Approccio One Health alla sorveglianza integrata della West Nile Disease in Regione Toscana negli anni 2022-2024",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1NcjJicUowaElWTlA5WDRqX19EcFVvelFXQ0JlQVl0djZZM0JSMWhvRkd0NVFGamtTUUk1V3RwdnVUNWRwVE56WmZzUjMxenBqWDhzX2doZzh4cW10MmtOQ3VySXY1SFdNZEN6V0NhZDFtZ3M?oc=5",
@@ -24,13 +31,6 @@ window.QO_DATI = {
       "tipo": "ufficiale"
     },
     {
-      "titolo": "Multi-agency report emphasises need for sustained action on antimicrobial use to tackle resistance",
-      "url": "https://www.ecdc.europa.eu/en/news-events/multi-agency-report-emphasises-need-sustained-action-antimicrobial-use-tackle",
-      "data": "2026-12-15T09:59:35.000Z",
-      "fonte": "ECDC (in inglese)",
-      "tipo": "ufficiale"
-    },
-    {
       "titolo": "Associazioni oncologia, 'legge sui caregiver importante passo avanti'",
       "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/23/associazioni-oncologia-legge-sui-caregiver-importante-passo-avanti_8a5e2123-2e38-4c4c-a937-8999b1554b19.html",
       "data": "2026-12-23T12:55:04.000Z",
@@ -48,7 +48,7 @@ window.QO_DATI = {
   "stato": {
     "Ministero della Salute": 7,
     "Istituto Superiore di Sanità": 2,
-    "ISS EpiCentro": 3,
+    "ISS EpiCentro": 2,
     "ECDC (in inglese)": 3,
     "ANSA Salute": 3
   }
