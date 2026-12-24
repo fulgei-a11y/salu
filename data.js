@@ -1,6 +1,6 @@
 /* Notizie del giorno, generate automaticamente dagli script. */
 window.QO_DATI = {
-  "aggiornato": "2026-12-24T12:24:20.058Z",
+  "aggiornato": "2026-12-24T20:36:28.859Z",
   "notizie": [
     {
       "titolo": "Integratori alimentari: nuove disposizioni sui derivati dell’idrossiantracene",
@@ -31,16 +31,16 @@ window.QO_DATI = {
       "tipo": "ufficiale"
     },
     {
-      "titolo": "Associazioni oncologia, 'legge sui caregiver importante passo avanti'",
-      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/23/associazioni-oncologia-legge-sui-caregiver-importante-passo-avanti_8a5e2123-2e38-4c4c-a937-8999b1554b19.html",
-      "data": "2026-12-23T12:55:04.000Z",
+      "titolo": "Iss, 'influenza cresce ma Covid continua a circolare, 740mila casi da novembre'",
+      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/24/iss-influenza-cresce-ma-covid-continua-a-circolare-740mila-casi-da-novembre_6bba7c06-005e-406e-b34c-dd3096e45742.html",
+      "data": "2026-12-24T13:24:18.000Z",
       "fonte": "ANSA Salute",
       "tipo": "stampa"
     },
     {
-      "titolo": "Dall'attività fisica al sonno, servono da 10 a 22 ore al giorno per una vita sana",
-      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/22/dallattivita-fisica-al-sonno-servono-da-10-a-22-ore-al-giorno-per-una-vita-sana_e27801f9-82c3-4850-95f2-e449907ba081.html",
-      "data": "2026-12-22T15:19:00.000Z",
+      "titolo": "Associazioni oncologia, 'legge sui caregiver importante passo avanti'",
+      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/23/associazioni-oncologia-legge-sui-caregiver-importante-passo-avanti_8a5e2123-2e38-4c4c-a937-8999b1554b19.html",
+      "data": "2026-12-23T12:55:04.000Z",
       "fonte": "ANSA Salute",
       "tipo": "stampa"
     }
@@ -50,6 +50,6 @@ window.QO_DATI = {
     "Istituto Superiore di Sanità": 2,
     "ISS EpiCentro": 2,
     "ECDC (in inglese)": 3,
-    "ANSA Salute": 3
+    "ANSA Salute": 2
   }
 };
