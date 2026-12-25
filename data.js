@@ -1,6 +1,6 @@
 /* Notizie del giorno, generate automaticamente dagli script. */
 window.QO_DATI = {
-  "aggiornato": "2026-12-24T20:36:28.859Z",
+  "aggiornato": "2026-12-25T12:10:22.739Z",
   "notizie": [
     {
       "titolo": "Integratori alimentari: nuove disposizioni sui derivati dell’idrossiantracene",
@@ -17,6 +17,13 @@ window.QO_DATI = {
       "tipo": "ufficiale"
     },
     {
+      "titolo": "La sicurezza dei materiali e oggetti a contatto con gli alimenti: il ruolo dell’ISS",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWExWenFTd0YzS2lMZGVUbkZEREk1NElRZ2lHT3VJdmdkZWxYUVNoUjhLUENVaWU5QU1yUERlVGlPc2VBZmx2OHF6Ui1ibDVCNmxuZkpCOGhlc1VtLUhWdmNYX0Nvc3M4RXJIYXowVHFVdVkzd3FUc0VJbHktbW5URA?oc=5",
+      "data": "2026-12-22T08:00:00.000Z",
+      "fonte": "ISS EpiCentro",
+      "tipo": "ufficiale"
+    },
+    {
       "titolo": "Ogni anno 30mila segnalazioni di intossicazioni da prodotti chimici, nel 43% dei casi sotto i sei anni; le regole per ridurre i rischi in casa",
       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9vZ2Y0TTdQZjRFc1E3OUpBbmJWYkNuUXY0ckhSRl94alNYZ2FhTmJqRFBXVzNTT0ZEMnI1Z2lZS3NlY19qeG1JaWFR?oc=5",
       "data": "2026-12-21T08:00:00.000Z",
@@ -24,16 +31,9 @@ window.QO_DATI = {
       "tipo": "ufficiale"
     },
     {
-      "titolo": "Sorveglianza RespiVirNet: cresce leggermente l’incidenza delle infezioni respiratorie, 670mila nuovi casi nell'ultima settimana",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxObm5ubzlQQTNicC1PSElhZndWb3d5VVRVZWhIM3VSRHB2Y2ZZeFNjUTN3RThBblRMVmZEcFhqSTR5WWlvbTM5TFg1NGFkSXlSVzF6UGNocmJ4V3V3bVVpbDJiRVlFUE9BcTFUM2JLWndLbXUxQ1NzVVRkTlhheU5LTy1ZUE84d1ZlNTFNUEZQUk1PYTI1eFFMSmFZMGJYUmxMSUxaZEVzQlB2NDVKV3lSS01XUWp1SGI4anFsQThYUW04TnYyTUF0MGZodDg5Sy13MXB4dUtfUUdoOFNyVktjTA?oc=5",
-      "data": "2026-12-18T08:00:00.000Z",
-      "fonte": "Istituto Superiore di Sanità",
-      "tipo": "ufficiale"
-    },
-    {
-      "titolo": "Iss, 'influenza cresce ma Covid continua a circolare, 740mila casi da novembre'",
+      "titolo": "L'Iss: 'L'influenza cresce ma il Covid continua a circolare, 740mila casi da novembre'",
       "url": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/24/iss-influenza-cresce-ma-covid-continua-a-circolare-740mila-casi-da-novembre_6bba7c06-005e-406e-b34c-dd3096e45742.html",
-      "data": "2026-12-24T13:24:18.000Z",
+      "data": "2026-12-24T20:33:30.000Z",
       "fonte": "ANSA Salute",
       "tipo": "stampa"
     },
@@ -46,9 +46,9 @@ window.QO_DATI = {
     }
   ],
   "stato": {
-    "Ministero della Salute": 7,
+    "Ministero della Salute": 6,
     "Istituto Superiore di Sanità": 2,
-    "ISS EpiCentro": 2,
+    "ISS EpiCentro": 3,
     "ECDC (in inglese)": 3,
     "ANSA Salute": 2
   }
