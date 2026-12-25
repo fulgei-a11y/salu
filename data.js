@@ -1,6 +1,6 @@
 /* Notizie del giorno, generate automaticamente dagli script. */
 window.QO_DATI = {
-  "aggiornato": "2026-12-25T12:10:22.739Z",
+  "aggiornato": "2026-12-25T20:30:42.294Z",
   "notizie": [
     {
       "titolo": "Integratori alimentari: nuove disposizioni sui derivati dell’idrossiantracene",
@@ -17,8 +17,8 @@ window.QO_DATI = {
       "tipo": "ufficiale"
     },
     {
-      "titolo": "La sicurezza dei materiali e oggetti a contatto con gli alimenti: il ruolo dell’ISS",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWExWenFTd0YzS2lMZGVUbkZEREk1NElRZ2lHT3VJdmdkZWxYUVNoUjhLUENVaWU5QU1yUERlVGlPc2VBZmx2OHF6Ui1ibDVCNmxuZkpCOGhlc1VtLUhWdmNYX0Nvc3M4RXJIYXowVHFVdVkzd3FUc0VJbHktbW5URA?oc=5",
+      "titolo": "Proteggere bambini e bambine dal marketing dei cibi non salutari: la nuova regolamentazione in Norvegia",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOXJCczFSUUkyQmdpaklvcHRGS21oMjJhc0hFTVpiYjlTVndCYjRFQ0h2VmJnUHBDNWF5RWJldGVRWVJlT1V6TkhJM2JOU0NMY2hCXzU5ZXc5d2VGQ01wM2ROaWRhd0dnNEV0MnotYUZ2Vkp6bThkM0NfQlh3RDVMRzdOSm81UVA0RTRneUxwbw?oc=5",
       "data": "2026-12-22T08:00:00.000Z",
       "fonte": "ISS EpiCentro",
       "tipo": "ufficiale"
@@ -49,7 +49,7 @@ window.QO_DATI = {
     "Ministero della Salute": 6,
     "Istituto Superiore di Sanità": 2,
     "ISS EpiCentro": 3,
-    "ECDC (in inglese)": 3,
+    "ECDC (in inglese)": 2,
     "ANSA Salute": 2
   }
 };
