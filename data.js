@@ -1,6 +1,6 @@
 /* Notizie del giorno, generate automaticamente dagli script. */
 window.QO_DATI = {
-  "aggiornato": "2026-12-26T11:39:01.597Z",
+  "aggiornato": "2026-12-26T19:23:30.036Z",
   "notizie": [
     {
       "titolo": "Calendario di vaccinazione e di immunizzazione passiva",
@@ -36,20 +36,13 @@ window.QO_DATI = {
       "data": "2026-12-26T10:55:06.000Z",
       "fonte": "ANSA Salute",
       "tipo": "stampa"
-    },
-    {
-      "titolo": "L'Iss: 'L'influenza cresce ma il Covid continua a circolare, 740mila casi da novembre'",
-      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/24/iss-influenza-cresce-ma-covid-continua-a-circolare-740mila-casi-da-novembre_6bba7c06-005e-406e-b34c-dd3096e45742.html",
-      "data": "2026-12-24T20:33:30.000Z",
-      "fonte": "ANSA Salute",
-      "tipo": "stampa"
     }
   ],
   "stato": {
     "Ministero della Salute": 6,
-    "Istituto Superiore di Sanità": "errore",
+    "Istituto Superiore di Sanità": 1,
     "ISS EpiCentro": 4,
     "ECDC (in inglese)": 2,
-    "ANSA Salute": 2
+    "ANSA Salute": 1
   }
 };
