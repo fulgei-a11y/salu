@@ -1,7 +1,14 @@
 /* Notizie del giorno, generate automaticamente dagli script. */
 window.QO_DATI = {
-  "aggiornato": "2026-12-25T20:30:42.294Z",
+  "aggiornato": "2026-12-26T11:39:01.597Z",
   "notizie": [
+    {
+      "titolo": "Calendario di vaccinazione e di immunizzazione passiva",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObE12bDdWU1o4NG1aWWdVdjJCQUlGVlNYRHdlalJQcnhvd2lweEV5RmNHdllzUlVoREhLc1huTEQ4TWdKRzdEemdZTVBqRUFnV2FUc2E1MGt0bzdIUkpfU001MEhyOWhCLXdFbzNEYzhkNzFhNXp0a1FvOU1aR0haY1lDSkw4MExOcm5rMG5iWkJHem1zN2RTSE91YngwNEU4ZFQ3T3A0Z0xrdw?oc=5",
+      "data": "2026-12-25T21:29:04.000Z",
+      "fonte": "Ministero della Salute",
+      "tipo": "ufficiale"
+    },
     {
       "titolo": "Integratori alimentari: nuove disposizioni sui derivati dell’idrossiantracene",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZklmYzFIWWV6Z0lIRHBFYTE3bkttSjBlUm1HMnN5bnpCbUE4UklKbG5IejE0NnBwc01ObzQtandILUd3S09QMHYxMk92U1lqUjY2d01JMVFSNXNCdGMwaU5QX3hGWVhNS05EVFVjYVpuc3gzMWtBSUo2djJxd1k1bU05ek9SNzNkenBjOGtpMC1LQlFZWnlxWkpjVzFJTS13UGhlRTViTThWbnhvd0J6eVhGNXhiNktEQi1IczZRTV9QV3l3b1RSVW5B?oc=5",
@@ -24,11 +31,11 @@ window.QO_DATI = {
       "tipo": "ufficiale"
     },
     {
-      "titolo": "Ogni anno 30mila segnalazioni di intossicazioni da prodotti chimici, nel 43% dei casi sotto i sei anni; le regole per ridurre i rischi in casa",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9vZ2Y0TTdQZjRFc1E3OUpBbmJWYkNuUXY0ckhSRl94alNYZ2FhTmJqRFBXVzNTT0ZEMnI1Z2lZS3NlY19qeG1JaWFR?oc=5",
-      "data": "2026-12-21T08:00:00.000Z",
-      "fonte": "Istituto Superiore di Sanità",
-      "tipo": "ufficiale"
+      "titolo": "Brasile, San Paolo registra il suo Natale più caldo di sempre",
+      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/26/brasile-san-paolo-registra-il-suo-natale-piu-caldo-di-sempre_54ad8173-4aef-4fde-9e06-2e648d6f5fb0.html",
+      "data": "2026-12-26T10:55:06.000Z",
+      "fonte": "ANSA Salute",
+      "tipo": "stampa"
     },
     {
       "titolo": "L'Iss: 'L'influenza cresce ma il Covid continua a circolare, 740mila casi da novembre'",
@@ -36,19 +43,12 @@ window.QO_DATI = {
       "data": "2026-12-24T20:33:30.000Z",
       "fonte": "ANSA Salute",
       "tipo": "stampa"
-    },
-    {
-      "titolo": "Associazioni oncologia, 'legge sui caregiver importante passo avanti'",
-      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/23/associazioni-oncologia-legge-sui-caregiver-importante-passo-avanti_8a5e2123-2e38-4c4c-a937-8999b1554b19.html",
-      "data": "2026-12-23T12:55:04.000Z",
-      "fonte": "ANSA Salute",
-      "tipo": "stampa"
     }
   ],
   "stato": {
     "Ministero della Salute": 6,
-    "Istituto Superiore di Sanità": 2,
-    "ISS EpiCentro": 3,
+    "Istituto Superiore di Sanità": "errore",
+    "ISS EpiCentro": 4,
     "ECDC (in inglese)": 2,
     "ANSA Salute": 2
   }
