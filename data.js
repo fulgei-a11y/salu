@@ -1,6 +1,6 @@
 /* Notizie del giorno, generate automaticamente dagli script. */
 window.QO_DATI = {
-  "aggiornato": "2026-12-26T19:23:30.036Z",
+  "aggiornato": "2026-12-27T11:45:42.843Z",
   "notizie": [
     {
       "titolo": "Calendario di vaccinazione e di immunizzazione passiva",
