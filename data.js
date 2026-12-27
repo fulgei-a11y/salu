@@ -1,6 +1,6 @@
 /* Notizie del giorno, generate automaticamente dagli script. */
 window.QO_DATI = {
-  "aggiornato": "2026-12-27T11:45:42.843Z",
+  "aggiornato": "2026-12-27T19:40:27.547Z",
   "notizie": [
     {
       "titolo": "Calendario di vaccinazione e di immunizzazione passiva",
@@ -39,9 +39,9 @@ window.QO_DATI = {
     }
   ],
   "stato": {
-    "Ministero della Salute": 6,
+    "Ministero della Salute": 5,
     "Istituto Superiore di Sanità": 1,
-    "ISS EpiCentro": 4,
+    "ISS EpiCentro": "errore",
     "ECDC (in inglese)": 2,
     "ANSA Salute": 1
   }
