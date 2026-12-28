@@ -1,6 +1,6 @@
 /* Notizie del giorno, generate automaticamente dagli script. */
 window.QO_DATI = {
-  "aggiornato": "2026-12-27T19:40:27.547Z",
+  "aggiornato": "2026-12-28T14:12:38.580Z",
   "notizie": [
     {
       "titolo": "Calendario di vaccinazione e di immunizzazione passiva",
@@ -24,25 +24,18 @@ window.QO_DATI = {
       "tipo": "ufficiale"
     },
     {
-      "titolo": "Proteggere bambini e bambine dal marketing dei cibi non salutari: la nuova regolamentazione in Norvegia",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOXJCczFSUUkyQmdpaklvcHRGS21oMjJhc0hFTVpiYjlTVndCYjRFQ0h2VmJnUHBDNWF5RWJldGVRWVJlT1V6TkhJM2JOU0NMY2hCXzU5ZXc5d2VGQ01wM2ROaWRhd0dnNEV0MnotYUZ2Vkp6bThkM0NfQlh3RDVMRzdOSm81UVA0RTRneUxwbw?oc=5",
-      "data": "2026-12-22T08:00:00.000Z",
-      "fonte": "ISS EpiCentro",
+      "titolo": "Ogni anno 30mila segnalazioni di intossicazioni da prodotti chimici, nel 43% dei casi sotto i sei anni; le regole per ridurre i rischi in casa",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9vZ2Y0TTdQZjRFc1E3OUpBbmJWYkNuUXY0ckhSRl94alNYZ2FhTmJqRFBXVzNTT0ZEMnI1Z2lZS3NlY19qeG1JaWFR?oc=5",
+      "data": "2026-12-21T08:00:00.000Z",
+      "fonte": "Istituto Superiore di Sanità",
       "tipo": "ufficiale"
-    },
-    {
-      "titolo": "Brasile, San Paolo registra il suo Natale più caldo di sempre",
-      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/26/brasile-san-paolo-registra-il-suo-natale-piu-caldo-di-sempre_54ad8173-4aef-4fde-9e06-2e648d6f5fb0.html",
-      "data": "2026-12-26T10:55:06.000Z",
-      "fonte": "ANSA Salute",
-      "tipo": "stampa"
     }
   ],
   "stato": {
     "Ministero della Salute": 5,
     "Istituto Superiore di Sanità": 1,
-    "ISS EpiCentro": "errore",
+    "ISS EpiCentro": 2,
     "ECDC (in inglese)": 2,
-    "ANSA Salute": 1
+    "ANSA Salute": 0
   }
 };
