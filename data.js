@@ -1,6 +1,6 @@
 /* Notizie del giorno, generate automaticamente dagli script. */
 window.QO_DATI = {
-  "aggiornato": "2026-12-29T00:09:35.913Z",
+  "aggiornato": "2026-12-29T13:29:13.920Z",
   "notizie": [
     {
       "titolo": "Calendario di vaccinazione e di immunizzazione passiva",
@@ -29,13 +29,27 @@ window.QO_DATI = {
       "data": "2026-12-22T08:00:00.000Z",
       "fonte": "ISS EpiCentro",
       "tipo": "ufficiale"
+    },
+    {
+      "titolo": "Da infezioni a danni permanenti, esperti lanciano allarme su medicina estetica abusiva",
+      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/29/da-infezioni-a-danni-permanenti-esperti-lanciano-allarme-su-medicina-estetica-abusiva_64392782-f6a5-4825-bd75-e4acacfcbc22.html",
+      "data": "2026-12-29T12:27:13.000Z",
+      "fonte": "ANSA Salute",
+      "tipo": "stampa"
+    },
+    {
+      "titolo": "Cucinare in casa può ridurre del 39% il rischio cardiovascolare in 10 anni",
+      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/alimentazione/2026/12/29/cucinare-in-casa-puo-ridurre-del-39-il-rischio-cardiovascolare-in-10-anni_5ba6fed9-ec17-4fee-8496-6380ce52f7a4.html",
+      "data": "2026-12-29T10:54:48.000Z",
+      "fonte": "ANSA Salute",
+      "tipo": "stampa"
     }
   ],
   "stato": {
-    "Ministero della Salute": 5,
-    "Istituto Superiore di Sanità": 1,
-    "ISS EpiCentro": 4,
+    "Ministero della Salute": 4,
+    "Istituto Superiore di Sanità": "errore",
+    "ISS EpiCentro": 3,
     "ECDC (in inglese)": 2,
-    "ANSA Salute": 0
+    "ANSA Salute": 4
   }
 };
