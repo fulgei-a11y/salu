@@ -1,6 +1,6 @@
 /* Notizie del giorno, generate automaticamente dagli script. */
 window.QO_DATI = {
-  "aggiornato": "2026-12-30T12:48:22.011Z",
+  "aggiornato": "2026-12-30T21:16:25.845Z",
   "notizie": [
     {
       "titolo": "Calendario di vaccinazione e di immunizzazione passiva",
@@ -17,13 +17,6 @@ window.QO_DATI = {
       "tipo": "ufficiale"
     },
     {
-      "titolo": "Approccio One Health alla sorveglianza integrata della West Nile Disease in Regione Toscana negli anni 2022-2024",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1NcjJicUowaElWTlA5WDRqX19EcFVvelFXQ0JlQVl0djZZM0JSMWhvRkd0NVFGamtTUUk1V3RwdnVUNWRwVE56WmZzUjMxenBqWDhzX2doZzh4cW10MmtOQ3VySXY1SFdNZEN6V0NhZDFtZ3M?oc=5",
-      "data": "2026-12-22T14:11:30.000Z",
-      "fonte": "ISS EpiCentro",
-      "tipo": "ufficiale"
-    },
-    {
       "titolo": "Proteggere bambini e bambine dal marketing dei cibi non salutari: la nuova regolamentazione in Norvegia",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOXJCczFSUUkyQmdpaklvcHRGS21oMjJhc0hFTVpiYjlTVndCYjRFQ0h2VmJnUHBDNWF5RWJldGVRWVJlT1V6TkhJM2JOU0NMY2hCXzU5ZXc5d2VGQ01wM2ROaWRhd0dnNEV0MnotYUZ2Vkp6bThkM0NfQlh3RDVMRzdOSm81UVA0RTRneUxwbw?oc=5",
       "data": "2026-12-22T08:00:00.000Z",
@@ -31,25 +24,32 @@ window.QO_DATI = {
       "tipo": "ufficiale"
     },
     {
+      "titolo": "La sicurezza dei materiali e oggetti a contatto con gli alimenti: il ruolo dell’ISS",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWExWenFTd0YzS2lMZGVUbkZEREk1NElRZ2lHT3VJdmdkZWxYUVNoUjhLUENVaWU5QU1yUERlVGlPc2VBZmx2OHF6Ui1ibDVCNmxuZkpCOGhlc1VtLUhWdmNYX0Nvc3M4RXJIYXowVHFVdVkzd3FUc0VJbHktbW5URA?oc=5",
+      "data": "2026-12-22T08:00:00.000Z",
+      "fonte": "ISS EpiCentro",
+      "tipo": "ufficiale"
+    },
+    {
+      "titolo": "Imprese sportive, nuova polizza per chi contrasta abusi e discriminazioni nello sport",
+      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/stili_di_vita/2026/12/30/imprese-sportive-nuova-polizza-per-chi-contrasta-abusi-e-discriminazioni-nello_76ceae40-5ca7-4b23-98a4-59b4349c130c.html",
+      "data": "2026-12-30T13:20:37.000Z",
+      "fonte": "ANSA Salute",
+      "tipo": "stampa"
+    },
+    {
       "titolo": "Da infezioni a danni permanenti, esperti lanciano allarme su medicina estetica abusiva",
       "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/29/da-infezioni-a-danni-permanenti-esperti-lanciano-allarme-su-medicina-estetica-abusiva_64392782-f6a5-4825-bd75-e4acacfcbc22.html",
       "data": "2026-12-29T12:27:13.000Z",
       "fonte": "ANSA Salute",
       "tipo": "stampa"
-    },
-    {
-      "titolo": "Cucinare in casa può ridurre del 39% il rischio cardiovascolare in 10 anni",
-      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/alimentazione/2026/12/29/cucinare-in-casa-puo-ridurre-del-39-il-rischio-cardiovascolare-in-10-anni_5ba6fed9-ec17-4fee-8496-6380ce52f7a4.html",
-      "data": "2026-12-29T10:54:48.000Z",
-      "fonte": "ANSA Salute",
-      "tipo": "stampa"
     }
   ],
   "stato": {
-    "Ministero della Salute": 4,
+    "Ministero della Salute": 3,
     "Istituto Superiore di Sanità": 1,
-    "ISS EpiCentro": 3,
+    "ISS EpiCentro": 2,
     "ECDC (in inglese)": 2,
-    "ANSA Salute": 4
+    "ANSA Salute": 5
   }
 };
