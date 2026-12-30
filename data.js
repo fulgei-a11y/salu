@@ -1,6 +1,6 @@
 /* Notizie del giorno, generate automaticamente dagli script. */
 window.QO_DATI = {
-  "aggiornato": "2026-12-29T21:48:26.532Z",
+  "aggiornato": "2026-12-30T12:48:22.011Z",
   "notizie": [
     {
       "titolo": "Calendario di vaccinazione e di immunizzazione passiva",
@@ -17,15 +17,15 @@ window.QO_DATI = {
       "tipo": "ufficiale"
     },
     {
-      "titolo": "Proteggere bambini e bambine dal marketing dei cibi non salutari: la nuova regolamentazione in Norvegia",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOXJCczFSUUkyQmdpaklvcHRGS21oMjJhc0hFTVpiYjlTVndCYjRFQ0h2VmJnUHBDNWF5RWJldGVRWVJlT1V6TkhJM2JOU0NMY2hCXzU5ZXc5d2VGQ01wM2ROaWRhd0dnNEV0MnotYUZ2Vkp6bThkM0NfQlh3RDVMRzdOSm81UVA0RTRneUxwbw?oc=5",
-      "data": "2026-12-22T08:00:00.000Z",
+      "titolo": "Approccio One Health alla sorveglianza integrata della West Nile Disease in Regione Toscana negli anni 2022-2024",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1NcjJicUowaElWTlA5WDRqX19EcFVvelFXQ0JlQVl0djZZM0JSMWhvRkd0NVFGamtTUUk1V3RwdnVUNWRwVE56WmZzUjMxenBqWDhzX2doZzh4cW10MmtOQ3VySXY1SFdNZEN6V0NhZDFtZ3M?oc=5",
+      "data": "2026-12-22T14:11:30.000Z",
       "fonte": "ISS EpiCentro",
       "tipo": "ufficiale"
     },
     {
-      "titolo": "La sicurezza dei materiali e oggetti a contatto con gli alimenti: il ruolo dell’ISS",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWExWenFTd0YzS2lMZGVUbkZEREk1NElRZ2lHT3VJdmdkZWxYUVNoUjhLUENVaWU5QU1yUERlVGlPc2VBZmx2OHF6Ui1ibDVCNmxuZkpCOGhlc1VtLUhWdmNYX0Nvc3M4RXJIYXowVHFVdVkzd3FUc0VJbHktbW5URA?oc=5",
+      "titolo": "Proteggere bambini e bambine dal marketing dei cibi non salutari: la nuova regolamentazione in Norvegia",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOXJCczFSUUkyQmdpaklvcHRGS21oMjJhc0hFTVpiYjlTVndCYjRFQ0h2VmJnUHBDNWF5RWJldGVRWVJlT1V6TkhJM2JOU0NMY2hCXzU5ZXc5d2VGQ01wM2ROaWRhd0dnNEV0MnotYUZ2Vkp6bThkM0NfQlh3RDVMRzdOSm81UVA0RTRneUxwbw?oc=5",
       "data": "2026-12-22T08:00:00.000Z",
       "fonte": "ISS EpiCentro",
       "tipo": "ufficiale"
@@ -48,7 +48,7 @@ window.QO_DATI = {
   "stato": {
     "Ministero della Salute": 4,
     "Istituto Superiore di Sanità": 1,
-    "ISS EpiCentro": 2,
+    "ISS EpiCentro": 3,
     "ECDC (in inglese)": 2,
     "ANSA Salute": 4
   }
