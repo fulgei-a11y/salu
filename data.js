@@ -1,18 +1,11 @@
 /* Notizie del giorno, generate automaticamente dagli script. */
 window.QO_DATI = {
-  "aggiornato": "2026-12-30T21:16:25.845Z",
+  "aggiornato": "2026-12-31T13:03:05.735Z",
   "notizie": [
     {
       "titolo": "Calendario di vaccinazione e di immunizzazione passiva",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObE12bDdWU1o4NG1aWWdVdjJCQUlGVlNYRHdlalJQcnhvd2lweEV5RmNHdllzUlVoREhLc1huTEQ4TWdKRzdEemdZTVBqRUFnV2FUc2E1MGt0bzdIUkpfU001MEhyOWhCLXdFbzNEYzhkNzFhNXp0a1FvOU1aR0haY1lDSkw4MExOcm5rMG5iWkJHem1zN2RTSE91YngwNEU4ZFQ3T3A0Z0xrdw?oc=5",
       "data": "2026-12-25T21:29:04.000Z",
-      "fonte": "Ministero della Salute",
-      "tipo": "ufficiale"
-    },
-    {
-      "titolo": "Integratori alimentari: nuove disposizioni sui derivati dell’idrossiantracene",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZklmYzFIWWV6Z0lIRHBFYTE3bkttSjBlUm1HMnN5bnpCbUE4UklKbG5IejE0NnBwc01ObzQtandILUd3S09QMHYxMk92U1lqUjY2d01JMVFSNXNCdGMwaU5QX3hGWVhNS05EVFVjYVpuc3gzMWtBSUo2djJxd1k1bU05ek9SNzNkenBjOGtpMC1LQlFZWnlxWkpjVzFJTS13UGhlRTViTThWbnhvd0J6eVhGNXhiNktEQi1IczZRTV9QV3l3b1RSVW5B?oc=5",
-      "data": "2026-12-23T20:38:35.000Z",
       "fonte": "Ministero della Salute",
       "tipo": "ufficiale"
     },
@@ -31,25 +24,32 @@ window.QO_DATI = {
       "tipo": "ufficiale"
     },
     {
+      "titolo": "Ogni anno 30mila segnalazioni di intossicazioni da prodotti chimici, nel 43% dei casi sotto i sei anni; le regole per ridurre i rischi in casa",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9vZ2Y0TTdQZjRFc1E3OUpBbmJWYkNuUXY0ckhSRl94alNYZ2FhTmJqRFBXVzNTT0ZEMnI1Z2lZS3NlY19qeG1JaWFR?oc=5",
+      "data": "2026-12-21T08:00:00.000Z",
+      "fonte": "Istituto Superiore di Sanità",
+      "tipo": "ufficiale"
+    },
+    {
+      "titolo": "Influenza, casi in lieve calo ma più accessi al Pronto soccorso e ricoveri",
+      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/31/influenza-iss-casi-in-lieve-calo-ma-piu-accessi-a-pronto-soccorso-e-ricoveri_2176fdfc-e622-486d-abe9-2335d2b5f024.html",
+      "data": "2026-12-31T12:47:43.000Z",
+      "fonte": "ANSA Salute",
+      "tipo": "stampa"
+    },
+    {
       "titolo": "Imprese sportive, nuova polizza per chi contrasta abusi e discriminazioni nello sport",
       "url": "https://www.ansa.it/canale_saluteebenessere/notizie/stili_di_vita/2026/12/30/imprese-sportive-nuova-polizza-per-chi-contrasta-abusi-e-discriminazioni-nello_76ceae40-5ca7-4b23-98a4-59b4349c130c.html",
       "data": "2026-12-30T13:20:37.000Z",
       "fonte": "ANSA Salute",
       "tipo": "stampa"
-    },
-    {
-      "titolo": "Da infezioni a danni permanenti, esperti lanciano allarme su medicina estetica abusiva",
-      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/29/da-infezioni-a-danni-permanenti-esperti-lanciano-allarme-su-medicina-estetica-abusiva_64392782-f6a5-4825-bd75-e4acacfcbc22.html",
-      "data": "2026-12-29T12:27:13.000Z",
-      "fonte": "ANSA Salute",
-      "tipo": "stampa"
     }
   ],
   "stato": {
-    "Ministero della Salute": 3,
+    "Ministero della Salute": 2,
     "Istituto Superiore di Sanità": 1,
     "ISS EpiCentro": 2,
-    "ECDC (in inglese)": 2,
-    "ANSA Salute": 5
+    "ECDC (in inglese)": 1,
+    "ANSA Salute": 2
   }
 };
