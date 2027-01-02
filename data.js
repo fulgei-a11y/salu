@@ -1,6 +1,6 @@
 /* Notizie del giorno, generate automaticamente dagli script. */
 window.QO_DATI = {
-  "aggiornato": "2027-01-02T12:10:51.714Z",
+  "aggiornato": "2027-01-02T19:57:30.970Z",
   "notizie": [
     {
       "titolo": "Proteggere bambini e bambine dal marketing dei cibi non salutari: la nuova regolamentazione in Norvegia",
@@ -31,16 +31,9 @@ window.QO_DATI = {
       "tipo": "ufficiale"
     },
     {
-      "titolo": "Influenza, casi in lieve calo ma più accessi al Pronto soccorso e ricoveri",
-      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/31/influenza-iss-casi-in-lieve-calo-ma-piu-accessi-a-pronto-soccorso-e-ricoveri_2176fdfc-e622-486d-abe9-2335d2b5f024.html",
-      "data": "2026-12-31T12:47:43.000Z",
-      "fonte": "ANSA Salute",
-      "tipo": "stampa"
-    },
-    {
-      "titolo": "Imprese sportive, nuova polizza per chi contrasta abusi e discriminazioni nello sport",
-      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/stili_di_vita/2026/12/30/imprese-sportive-nuova-polizza-per-chi-contrasta-abusi-e-discriminazioni-nello_76ceae40-5ca7-4b23-98a4-59b4349c130c.html",
-      "data": "2026-12-30T13:20:37.000Z",
+      "titolo": "Andreoni, 'il picco dell'influenza forse raggiunto ma con la ripresa i casi saliranno'",
+      "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2027/01/02/influenza-andreoni-picco-forse-raggiunto-ma-con-la-ripresa-casi-saliranno_41c3eca8-14fa-4614-ac04-45f554619193.html",
+      "data": "2027-01-02T18:01:21.000Z",
       "fonte": "ANSA Salute",
       "tipo": "stampa"
     }
@@ -50,6 +43,6 @@ window.QO_DATI = {
     "Istituto Superiore di Sanità": 1,
     "ISS EpiCentro": 2,
     "ECDC (in inglese)": 1,
-    "ANSA Salute": 2
+    "ANSA Salute": 1
   }
 };
