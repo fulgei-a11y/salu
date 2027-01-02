@@ -1,14 +1,7 @@
 /* Notizie del giorno, generate automaticamente dagli script. */
 window.QO_DATI = {
-  "aggiornato": "2027-01-01T21:40:17.412Z",
+  "aggiornato": "2027-01-02T12:10:51.714Z",
   "notizie": [
-    {
-      "titolo": "Calendario di vaccinazione e di immunizzazione passiva",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObE12bDdWU1o4NG1aWWdVdjJCQUlGVlNYRHdlalJQcnhvd2lweEV5RmNHdllzUlVoREhLc1huTEQ4TWdKRzdEemdZTVBqRUFnV2FUc2E1MGt0bzdIUkpfU001MEhyOWhCLXdFbzNEYzhkNzFhNXp0a1FvOU1aR0haY1lDSkw4MExOcm5rMG5iWkJHem1zN2RTSE91YngwNEU4ZFQ3T3A0Z0xrdw?oc=5",
-      "data": "2026-12-25T21:29:04.000Z",
-      "fonte": "Ministero della Salute",
-      "tipo": "ufficiale"
-    },
     {
       "titolo": "Proteggere bambini e bambine dal marketing dei cibi non salutari: la nuova regolamentazione in Norvegia",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOXJCczFSUUkyQmdpaklvcHRGS21oMjJhc0hFTVpiYjlTVndCYjRFQ0h2VmJnUHBDNWF5RWJldGVRWVJlT1V6TkhJM2JOU0NMY2hCXzU5ZXc5d2VGQ01wM2ROaWRhd0dnNEV0MnotYUZ2Vkp6bThkM0NfQlh3RDVMRzdOSm81UVA0RTRneUxwbw?oc=5",
@@ -31,6 +24,13 @@ window.QO_DATI = {
       "tipo": "ufficiale"
     },
     {
+      "titolo": "Multi-agency report emphasises need for sustained action on antimicrobial use to tackle resistance",
+      "url": "https://www.ecdc.europa.eu/en/news-events/multi-agency-report-emphasises-need-sustained-action-antimicrobial-use-tackle",
+      "data": "2026-12-15T09:59:35.000Z",
+      "fonte": "ECDC (in inglese)",
+      "tipo": "ufficiale"
+    },
+    {
       "titolo": "Influenza, casi in lieve calo ma più accessi al Pronto soccorso e ricoveri",
       "url": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/31/influenza-iss-casi-in-lieve-calo-ma-piu-accessi-a-pronto-soccorso-e-ricoveri_2176fdfc-e622-486d-abe9-2335d2b5f024.html",
       "data": "2026-12-31T12:47:43.000Z",
@@ -46,7 +46,7 @@ window.QO_DATI = {
     }
   ],
   "stato": {
-    "Ministero della Salute": 2,
+    "Ministero della Salute": 1,
     "Istituto Superiore di Sanità": 1,
     "ISS EpiCentro": 2,
     "ECDC (in inglese)": 1,
